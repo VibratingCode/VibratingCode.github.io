@@ -1,28 +1,27 @@
 {
  "site": {
   "name": "VibratingCode",
-  "title": "VibratingCode — games, tools and small worlds",
+  "title": "VibratingCode — games and tools",
   "owner": "VibratingCode",
   "url": "https://vibratingcode.github.io/",
   "base": "/",
   "github": "https://github.com/VibratingCode",
   "self_repo": "VibratingCode.github.io",
-  "description": "Games, tools and small worlds by VibratingCode. See them, play the ones that run in a browser, and read the source on GitHub.",
+  "description": "Games and tools by VibratingCode. See them, play the ones that run in a browser, and read the source on GitHub.",
   "colophon": "The screenshots are the real thing. The sky and the planets behind them are drawn live in your browser."
  },
  "home": {
   "eyebrow": [
    "VibratingCode",
    "Games",
-   "Tools",
-   "Small worlds"
+   "Tools"
   ],
-  "title": "An atlas of *small worlds*",
-  "sub": "Eight projects. Several of them run right here, in your browser.",
-  "cue": "Browse",
+  "title": "Welcome. *Stay a while.*",
+  "sub": "These are the games and tools I've been making. A few of them run right here in your browser, so go ahead and play.",
+  "cue": "Have a look",
   "index_label": "Index",
-  "index_title": "The system, *entire*",
-  "index_lede": "Every project in one place, each on its own orbit.",
+  "index_title": "Everything, *in one place*",
+  "index_lede": "All eight projects, each on its own orbit.",
   "sky": {
    "void": "#05060a",
    "c1": "#7f8fb8",

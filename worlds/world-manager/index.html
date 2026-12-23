@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>World Manager — VibratingCode</title>
+<meta name="description" content="A self-contained web app for running a fictional colony world: a generated planet, its people, its lore and an endless timeline.">
+<meta name="theme-color" content="#05060a">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://vibratingcode.github.io/worlds/world-manager/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VibratingCode">
+<meta property="og:title" content="World Manager — VibratingCode">
+<meta property="og:description" content="A self-contained web app for running a fictional colony world: a generated planet, its people, its lore and an endless timeline.">
+<meta property="og:url" content="https://vibratingcode.github.io/worlds/world-manager/">
+<meta property="og:image" content="https://vibratingcode.github.io/assets/shots/world-manager/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=cormorant-garamond:300,300i,400,400i,500|hanken-grotesk:300,400,500|dm-mono:300,400&display=swap">
+<link rel="stylesheet" href="../../assets/css/atlas.css?v=b337eca554">
+<script>(function(d){var c=d.className.replace('no-js','js');try{var m=localStorage.getItem('atlas-motion');if(m?m==='off':matchMedia('(prefers-reduced-motion: reduce)').matches)c+=' still'}catch(e){}d.className=c})(document.documentElement)</script>
+<script type="module" src="../../assets/js/app.js?v=b337eca554"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "World Manager", "description": "A self-contained web app for running a fictional colony world: a generated planet, its people, its lore and an endless timeline.", "author": {"@type": "Person", "name": "VibratingCode", "url": "https://github.com/VibratingCode"}, "dateCreated": "2026-10-28T01:43:32Z", "dateModified": "2026-11-02T23:47:16Z", "url": "https://vibratingcode.github.io/world-manager/"}</script>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<div id="app" data-page="world" data-root="../../" data-world="world-manager" data-next="ghostpip">
+<header class="mast">
+  <a class="mast__mark" href="../../" aria-label="VibratingCode, home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><circle cx="12" cy="12" r="3.1" fill="currentColor" stroke="none"/><ellipse class="orbit" cx="12" cy="12" rx="10.5" ry="4.2" transform="rotate(-24 12 12)" opacity=".75"/></svg><span>VibratingCode</span></a>
+  <nav class="mast__nav" aria-label="Site">
+    <a href="../../#play">Play</a>
+    <a href="../../#index">Index</a>
+    <a href="https://github.com/VibratingCode" target="_blank" rel="noopener">GitHub<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+  </nav>
+</header>
+<main id="main" tabindex="-1" style="--w-a:#c9b98f;--w-b:#7fb4ff">
+  <header class="store-head">
+    <div class="store-head__text">
+      <a class="link store-head__back" href="../../#apps" data-reveal><span aria-hidden="true">←</span> All projects</a>
+      <p class="label" data-reveal style="--i:1">App <i>·</i> Browser <i>·</i> Live</p>
+      <h1 class="display" data-reveal style="--i:2">World Manager</h1>
+      <p class="tagline" data-reveal style="--i:3">A planet to explore, sculpt, paint and settle.</p>
+    </div>
+    <span class="store-head__planet" data-planet="world-manager" aria-hidden="true"></span>
+  </header>
+
+  <div class="store">
+    <div class="store__main" data-reveal style="--i:4">
+    <div class="stage" data-stage>
+      <div class="stage__screen" data-screen>
+        <img class="stage__img" data-main src="../../assets/shots/world-manager/01.webp" alt="Home: the planet, turning on its axis" decoding="async">
+        <button class="stage__play" type="button" data-play="https://vibratingcode.github.io/world-manager/" data-title="World Manager"><span class="stage__tri" aria-hidden="true"></span>Open it here</button>
+      </div>
+      <div class="stage__bar">
+        <p class="stage__cap" data-cap>Home: the planet, turning on its axis</p>
+        <span class="stage__tools">
+          <button class="stage__tool" type="button" data-full hidden>Full screen</button>
+          <button class="stage__tool" type="button" data-stop hidden>Close</button>
+          <span class="stage__count" data-count aria-hidden="true">1 / 8</span>
+        </span>
+      </div>
+      <div class="stage__thumbs" role="group" aria-label="Screenshots of World Manager">
+        <button class="thumb is-on" type="button" data-shot="0" data-src="../../assets/shots/world-manager/01.webp" data-cap="Home: the planet, turning on its axis" aria-pressed="true" aria-label="Screenshot 1 of 8: Home: the planet, turning on its axis"><img src="../../assets/shots/world-manager/01-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="1" data-src="../../assets/shots/world-manager/02.webp" data-cap="The whole world on the map" aria-pressed="false" aria-label="Screenshot 2 of 8: The whole world on the map"><img src="../../assets/shots/world-manager/02-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="2" data-src="../../assets/shots/world-manager/03.webp" data-cap="A town plan" aria-pressed="false" aria-label="Screenshot 3 of 8: A town plan"><img src="../../assets/shots/world-manager/03-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="3" data-src="../../assets/shots/world-manager/04.webp" data-cap="Walking a street of the capital" aria-pressed="false" aria-label="Screenshot 4 of 8: Walking a street of the capital"><img src="../../assets/shots/world-manager/04-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="4" data-src="../../assets/shots/world-manager/05.webp" data-cap="A ship&#x27;s deck plan" aria-pressed="false" aria-label="Screenshot 5 of 8: A ship&#x27;s deck plan"><img src="../../assets/shots/world-manager/05-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="5" data-src="../../assets/shots/world-manager/06.webp" data-cap="A dungeon map" aria-pressed="false" aria-label="Screenshot 6 of 8: A dungeon map"><img src="../../assets/shots/world-manager/06-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="6" data-src="../../assets/shots/world-manager/07.webp" data-cap="On foot in a tropical forest" aria-pressed="false" aria-label="Screenshot 7 of 8: On foot in a tropical forest"><img src="../../assets/shots/world-manager/07-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="7" data-src="../../assets/shots/world-manager/08.webp" data-cap="Settlements, routes and a river" aria-pressed="false" aria-label="Screenshot 8 of 8: Settlements, routes and a river"><img src="../../assets/shots/world-manager/08-t.webp" alt="" loading="lazy" decoding="async"></button>
+      </div>
+    </div>
+    </div>
+    <aside class="buybox" data-reveal style="--i:5" aria-label="About World Manager">
+      <p class="buybox__gist">A self-contained web app for running a fictional colony world: a generated planet, its people, its lore and an endless timeline.</p>
+      <p class="buybox__acts"><button class="btn btn--light" type="button" data-play-go><span class="stage__tri" aria-hidden="true"></span>Open it here</button><a class="btn" href="https://vibratingcode.github.io/world-manager/" target="_blank" rel="noopener">Open in a new tab <span class="arrow arrow--out" aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a><a class="btn" href="https://github.com/VibratingCode/world-manager" target="_blank" rel="noopener">Source on GitHub <span class="arrow arrow--out" aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+      <dl class="facts facts--tight">
+        <div><dt>Platform</dt><dd>Web browser (built for Firefox), installable</dd></div>
+        <div><dt>Built with</dt><dd>A single HTML file</dd></div>
+        <div><dt>Status</dt><dd>Live</dd></div>
+        <div><dt>Started</dt><dd><time datetime="2026-10-28T01:43:32Z">28 Oct 2026</time></dd></div>
+        <div><dt>Last update</dt><dd><time datetime="2026-11-02T23:47:16Z" data-live="pushed" data-repo="world-manager" data-format="long">2 Nov 2026</time></dd></div>
+        <div><dt>Licence</dt><dd>Not stated</dd></div>
+      </dl>
+      <div class="buybox__made">
+        <div class="bar" role="img" aria-label="Languages: HTML 100%, JavaScript 0.1%"><span style="flex:99.88"></span><span style="flex:0.60"></span></div>
+        <ul class="legend" aria-hidden="true"><li>HTML<b>100%</b></li><li>JavaScript<b>0.1%</b></li></ul>
+      </div>
+    </aside>
+  </div>
+
+  <section class="passage" aria-labelledby="p-about">
+    <h2 class="label" id="p-about" data-reveal>About</h2>
+    <div class="passage__main">
+      <p class="lede" data-reveal>A self-contained web app for running a fictional colony world: a generated planet you can explore, sculpt, paint and settle.</p>
+      <div class="prose" data-reveal style="--i:1">
+        <p>It opens on your planet: the real terrain of the world on the map, drawn live on a globe with cloud, sunlight and air.</p>
+        <p>Characters have HP, stats, afflictions and blessings, inventories, magic and relationships. A codex holds lore, quests and session logs, and the timeline is counted from 0 CS, Colony Standard.</p>
+        <p>Everything lives in <code>index.html</code>. Once it has opened, it keeps working without a connection. It is built for Firefox on a PC with a mouse and keyboard.</p>
+      </div>
+    </div>
+  </section>
+  <section class="passage passage--wide" aria-labelledby="p-numbers">
+    <h2 class="label" id="p-numbers" data-reveal>In numbers</h2>
+    <div class="passage__main">
+      <ul class="figures">
+        <li class="figure" data-reveal style="--i:0"><span class="figure__n">0 CS</span><span class="label">where the timeline starts</span></li>
+        <li class="figure" data-reveal style="--i:1"><span class="figure__n">1</span><span class="label">file holds the whole app</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="passage" aria-labelledby="p-features">
+    <h2 class="label" id="p-features" data-reveal>Features</h2>
+    <div class="passage__main">
+      <ol class="features">
+        <li data-reveal><h3>Map</h3><p>Explore the generated planet, then place, sculpt, paint, stamp and measure. Places open under their own town plan or dungeon map.</p></li>
+        <li data-reveal><h3>People</h3><p>One person at a time: vitals, items, magic and more, with the rest of the party along the bottom.</p></li>
+        <li data-reveal><h3>Time</h3><p>A rail running down the screen. Drag or scroll to move through time, from days to aeons.</p></li>
+        <li data-reveal><h3>Codex</h3><p>Lore, quests and session logs that open like a page, under the planet.</p></li>
+        <li data-reveal><h3>Ships</h3><p>Deck plans built from modules, deck by deck.</p></li>
+        <li data-reveal><h3>Works offline</h3><p>Installable, with a service worker that caches the app.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="passage" aria-labelledby="p-controls">
+    <h2 class="label" id="p-controls" data-reveal>Keys</h2>
+    <div class="passage__main">
+      <table class="keys" data-reveal>
+        <tbody>
+          <tr><th scope="row">0 or M</th><td>Back to the menu</td></tr>
+          <tr><th scope="row">Drag</th><td>Turn the globe, or move through time</td></tr>
+          <tr><th scope="row">Ctrl + scroll</th><td>Zoom the timeline from days to aeons</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="shelf shelf--more" aria-labelledby="more-title">
+    <div class="shelf__head"><h2 class="shelf__title" id="more-title" data-reveal>More to see</h2></div>
+    <ul class="cards">
+      <li class="card" data-reveal style="--i:0;--w-a:#ffd98a">
+        <a href="../../worlds/sunarc-weather/" data-card="sunarc-weather">
+          <span class="card__cover"><img src="../../assets/shots/sunarc-weather/cover.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">Sunarc Weather</span>
+              <span class="card__tag">A sky that keeps the real hours.</span>
+              <span class="label">App <i>·</i> Browser</span>
+            </span>
+            <span class="card__emblem" data-emblem="sunarc-weather" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+      <li class="card" data-reveal style="--i:1;--w-a:#e3c9b8">
+        <a href="../../worlds/fictionforge/" data-card="fictionforge">
+          <span class="card__cover"><img src="../../assets/shots/fictionforge/cover.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">Fiction Forge</span>
+              <span class="card__tag">Props for stories, campaigns and roleplay.</span>
+              <span class="label">App <i>·</i> Browser</span>
+            </span>
+            <span class="card__emblem" data-emblem="fictionforge" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+      <li class="card" data-reveal style="--i:2;--w-a:#d9dbe0">
+        <a href="../../worlds/gunshipgame/" data-card="gunshipgame">
+          <span class="card__cover"><img src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_jdam.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">Gunship: Overwatch</span>
+              <span class="card__tag">Hold the last refuge from above.</span>
+              <span class="label">Game <i>·</i> Windows · Godot 4.7</span>
+            </span>
+            <span class="card__emblem" data-emblem="gunshipgame" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <nav class="onward" aria-label="Next project">
+    <a href="../ghostpip/">
+      <span class="label" data-reveal>Next <i>·</i> Tool <i>·</i> Windows 10/11</span>
+      <span class="display" data-reveal style="--i:1">Ghost PiP</span>
+      <span class="tagline" data-reveal style="--i:2">Picture-in-picture your mouse passes straight through.</span>
+      <span class="link onward__go" data-reveal style="--i:3">Continue <span class="arrow" aria-hidden="true">→</span></span>
+    </a>
+  </nav>
+</main>
+<footer class="colophon">
+  <p>The screenshots are the real thing. The sky and the planets behind them are drawn live in your browser.</p>
+  <div class="colophon__set">
+    <a href="https://github.com/VibratingCode" target="_blank" rel="noopener">github.com/VibratingCode<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+    <span>Set in Cormorant Garamond, Hanken Grotesk and DM Mono.</span>
+  </div>
+  <button class="motion" type="button" aria-pressed="false" data-motion>Motion</button>
+</footer>
+</div>
+<div class="sr-only" id="announcer" aria-live="polite" aria-atomic="true"></div>
+<noscript><style>[data-reveal]{opacity:1!important;transform:none!important;filter:none!important}</style></noscript>
+</body>
+</html>

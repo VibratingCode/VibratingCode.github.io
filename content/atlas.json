@@ -1,0 +1,1540 @@
+{
+ "site": {
+  "name": "VibratingCode",
+  "title": "VibratingCode — games, tools and small worlds",
+  "owner": "VibratingCode",
+  "url": "https://vibratingcode.github.io/",
+  "base": "/",
+  "github": "https://github.com/VibratingCode",
+  "self_repo": "VibratingCode.github.io",
+  "description": "Games, tools and small worlds by VibratingCode. See them, play the ones that run in a browser, and read the source on GitHub.",
+  "colophon": "The screenshots are the real thing. The sky and the planets behind them are drawn live in your browser."
+ },
+ "home": {
+  "eyebrow": [
+   "VibratingCode",
+   "Games",
+   "Tools",
+   "Small worlds"
+  ],
+  "title": "An atlas of *small worlds*",
+  "sub": "Eight projects. Several of them run right here, in your browser.",
+  "cue": "Browse",
+  "index_label": "Index",
+  "index_title": "The system, *entire*",
+  "index_lede": "Every project in one place, each on its own orbit.",
+  "sky": {
+   "void": "#05060a",
+   "c1": "#7f8fb8",
+   "c2": "#a98fa6",
+   "c3": "#d8c7a4",
+   "density": 0.42
+  },
+  "limb": {
+   "cool": "#5c8dff",
+   "warm": "#ffd2a1"
+  },
+  "star": {
+   "type": 6,
+   "seed": 1.0,
+   "colA": "#7a3b12",
+   "colB": "#e59a3c",
+   "colC": "#ffd98a",
+   "colD": "#fff3d6",
+   "atmo": "#ffcf8a",
+   "atmoAmt": 0.8,
+   "light": [
+    0,
+    0,
+    1
+   ],
+   "spin": 0.01,
+   "tilt": 0.1
+  },
+  "featured": "gunshipgame",
+  "shelves": [
+   {
+    "id": "play",
+    "title": "Play in your browser",
+    "note": "No install. Press play."
+   },
+   {
+    "id": "download",
+    "title": "Games to download",
+    "note": "Run from source on Windows."
+   },
+   {
+    "id": "apps",
+    "title": "Apps and tools",
+    "note": ""
+   }
+  ]
+ },
+ "worlds": [
+  {
+   "slug": "gunshipgame",
+   "repo": "Gunshipgame",
+   "name": "Gunship: Overwatch",
+   "kind": "Game",
+   "tagline": "Hold the last refuge from above.",
+   "gist": "A thermal-camera horde defence. You are the sensor operator of an AC-130 orbiting the last safe place in a dead city, with up to 80,000 infected walking toward it.",
+   "lede": "You are the sensor operator of an AC-130 gunship, orbiting the last safe place in a dead city. Up to 80,000 infected are walking toward it. *Hold them off.*",
+   "overview": [
+    "You start with two machine guns and work up through 82 weapon systems, from a twin .50 to a lunar strike, across 17 hand-built maps and two challenge maps.",
+    "Sorties are roguelite: pick an aircraft, a difficulty and a loadout, then take one of three perks after every wave. Your career, weapons and upgrades are kept for good.",
+    "Every sound is synthesised, and nothing is spoken."
+   ],
+   "figures": [
+    {
+     "value": "80,000",
+     "label": "infected alive at once"
+    },
+    {
+     "value": "82",
+     "label": "weapon systems"
+    },
+    {
+     "value": "17",
+     "label": "hand-built maps"
+    },
+    {
+     "value": "61",
+     "label": "perks"
+    }
+   ],
+   "features": [
+    {
+     "title": "A horde that is really that big",
+     "text": "Up to 80,000 infected alive at once, animated on the GPU, massing 1 to 3 km out and walking in at human pace."
+    },
+    {
+     "title": "82 weapons on eight ladders",
+     "text": "Guns, cannons, rockets and missiles, bombs, fire support, experimental, strategic and shenanigans. Each rung is unlocked by buying and qualifying on the one below."
+    },
+    {
+     "title": "Two cameras",
+     "text": "A thermal imager with real thermal behaviour, and a daylight colour camera. Weather and a day and night cycle change what each can see."
+    },
+    {
+     "title": "17 maps, each a different place",
+     "text": "A stadium in a gridded city, a prison on a river island, a fort in a lake reached by five bridges, an observatory in a crater, and more."
+    },
+    {
+     "title": "A war on the ground",
+     "text": "Rescues, convoys, medevacs, nests to demolish, danger-close calls, and a three-day campaign on every map that ends in an evacuation."
+    },
+    {
+     "title": "CAS mode",
+     "text": "Swap seats and hand-fly an A-10 while the AI flies the gunship."
+    }
+   ],
+   "facts": [
+    {
+     "label": "Platform",
+     "value": "Windows"
+    },
+    {
+     "label": "Engine",
+     "value": "Godot 4.7"
+    },
+    {
+     "label": "Status",
+     "value": "In development"
+    }
+   ],
+   "links": {
+    "repo": "https://github.com/VibratingCode/Gunshipgame"
+   },
+   "languages": {
+    "GDScript": 1046876,
+    "GDShader": 90082,
+    "Python": 36625,
+    "HTML": 12324
+   },
+   "created": "2026-10-28T03:17:59Z",
+   "pushed": "2026-12-22T20:48:57Z",
+   "license": null,
+   "accent": [
+    "#d9dbe0",
+    "#cfd3da"
+   ],
+   "render": {
+    "type": 8,
+    "seed": 3.1,
+    "colA": "#0b0c0e",
+    "colB": "#5d6066",
+    "colC": "#d9dbe0",
+    "colD": "#ffffff",
+    "atmo": "#cfd3da",
+    "atmoAmt": 0.18,
+    "light": [
+     -0.6,
+     0.4,
+     0.55
+    ],
+    "spin": 0.02,
+    "tilt": 0.2,
+    "ring": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "sky": {
+    "c1": "#8e949e",
+    "c2": "#6f7f8f",
+    "c3": "#d7d2c8",
+    "density": 0.4
+   },
+   "shot": {
+    "x": 0.76,
+    "y": 0.5,
+    "r": 0.33
+   },
+   "shotM": {
+    "x": 0.5,
+    "y": 0.3,
+    "r": 0.36
+   },
+   "hero": {
+    "x": 0.73,
+    "y": 0.45,
+    "r": 0.33
+   },
+   "heroM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.34
+   },
+   "orbit": {},
+   "platform": "Windows · Godot 4.7",
+   "shelf": "download",
+   "status": "In development",
+   "run": [
+    "Install Godot 4.7 (the standard build).",
+    "Clone the repository, or download it as a ZIP and unpack it.",
+    "Open the folder in Godot (import `project.godot`) and press F5."
+   ],
+   "run_note": "Keyboard and mouse or a controller, with rebindable keys. The full manual is in the repository's README.",
+   "shots": [
+    {
+     "src": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_jdam.jpg",
+     "thumb": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_jdam.jpg",
+     "caption": "A JDAM going off in a crowd on the thermal camera",
+     "alt": "A JDAM going off in a crowd on the thermal camera",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "src": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_thermal.jpg",
+     "thumb": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_thermal.jpg",
+     "caption": "The thermal imager: a crowd on a city street",
+     "alt": "The thermal imager: a crowd on a city street",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "src": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_colour_tv.jpg",
+     "thumb": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_colour_tv.jpg",
+     "caption": "The same fight on the colour TV camera",
+     "alt": "The same fight on the colour TV camera",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "src": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_night.jpg",
+     "thumb": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_night.jpg",
+     "caption": "The city at night on the colour camera",
+     "alt": "The city at night on the colour camera",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "src": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_moab.jpg",
+     "thumb": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_moab.jpg",
+     "caption": "A MOAB's shock ring crossing the city",
+     "alt": "A MOAB's shock ring crossing the city",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "src": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_causeway.jpg",
+     "thumb": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_causeway.jpg",
+     "caption": "AO Causeway: a fort on an island with five bridges",
+     "alt": "AO Causeway: a fort on an island with five bridges",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "src": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_starfall.jpg",
+     "thumb": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_starfall.jpg",
+     "caption": "AO Starfall: an observatory in an impact crater",
+     "alt": "AO Starfall: an observatory in an impact crater",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "src": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_armory.jpg",
+     "thumb": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_armory.jpg",
+     "caption": "The armory in the prep between waves",
+     "alt": "The armory in the prep between waves",
+     "w": 1600,
+     "h": 900
+    }
+   ],
+   "cover": "https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_jdam.jpg"
+  },
+  {
+   "slug": "xenohold",
+   "repo": "xenohold",
+   "name": "Xenohold",
+   "kind": "Game",
+   "tagline": "Hold the line, buy the doors, survive the hive.",
+   "gist": "A round-based first-person alien survival shooter across 17 arenas, with perks, wall guns, bosses and a full map editor.",
+   "lede": "A round-based first-person survival shooter. Alien creatures pour in from the vents every round; you earn points, open doors deeper into the map, and upgrade your weapons at the Mutation Forge.",
+   "overview": [
+    "There are 17 arenas, from a colony capital at night to a lunar base with low gravity. Each has its own lighting, weather, music and main quest.",
+    "It ships with Xenohold Editor, a map editor with a live 3D view: paint walls and floors, raise and ramp the ground, place props, traps and triggers, script events, set the waves, and test your map at once."
+   ],
+   "figures": [
+    {
+     "value": "17",
+     "label": "arenas"
+    },
+    {
+     "value": "0.0.1.4",
+     "label": "current version"
+    }
+   ],
+   "features": [
+    {
+     "title": "17 arenas",
+     "text": "Each split into named, furnished rooms, with buyable doors, perk machines, a power generator and a main quest."
+    },
+    {
+     "title": "Guns, perks and the Forge",
+     "text": "Wall weapons, perk machines and weapon upgrades, including electric guns whose bolts chain from creature to creature."
+    },
+    {
+     "title": "Make your own maps",
+     "text": "Start from an empty arena or a copy of an existing one. Zones, triggers, scripted events, moving and breakable pieces, and waves set per map."
+    },
+    {
+     "title": "Creatures that use the map",
+     "text": "The Drowner crosses deep water unseen. Burrowers rush through mud and quicksand, and flying creatures ride the wind."
+    },
+    {
+     "title": "Built for big fights",
+     "text": "Creatures are drawn as a handful of skinned meshes, and anything off screen or behind walls is not drawn at all."
+    }
+   ],
+   "facts": [
+    {
+     "label": "Platform",
+     "value": "Windows (launcher)"
+    },
+    {
+     "label": "Built with",
+     "value": "JavaScript, three.js"
+    },
+    {
+     "label": "Version",
+     "value": "0.0.1.4"
+    },
+    {
+     "label": "Status",
+     "value": "In development"
+    }
+   ],
+   "links": {
+    "repo": "https://github.com/VibratingCode/xenohold"
+   },
+   "languages": {
+    "JavaScript": 1449931,
+    "CSS": 61493,
+    "C#": 57530,
+    "Python": 47698,
+    "HTML": 37469,
+    "PowerShell": 12273
+   },
+   "created": "2026-10-28T03:32:14Z",
+   "pushed": "2026-10-28T03:32:20Z",
+   "license": null,
+   "accent": [
+    "#7fd6a6",
+    "#6fe0a8"
+   ],
+   "render": {
+    "type": 7,
+    "seed": 4.4,
+    "colA": "#07110d",
+    "colB": "#1f4a3a",
+    "colC": "#7fd6a6",
+    "colD": "#c8ffd9",
+    "atmo": "#6fe0a8",
+    "atmoAmt": 0.6,
+    "light": [
+     -0.6,
+     0.4,
+     0.55
+    ],
+    "spin": 0.02,
+    "tilt": 0.2,
+    "ring": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "sky": {
+    "c1": "#5f9c86",
+    "c2": "#4f7f9a",
+    "c3": "#b9d6a3",
+    "density": 0.6
+   },
+   "shot": {
+    "x": 0.7,
+    "y": 0.52,
+    "r": 0.24
+   },
+   "shotM": {
+    "x": 0.5,
+    "y": 0.3,
+    "r": 0.33
+   },
+   "hero": {
+    "x": 0.73,
+    "y": 0.45,
+    "r": 0.33
+   },
+   "heroM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.34
+   },
+   "orbit": {},
+   "platform": "Windows · Three.js",
+   "shelf": "download",
+   "status": "In development",
+   "run": [
+    "Clone the repository, or download it as a ZIP and unpack it.",
+    "Run `Xenohold.exe` to play, or `XenoholdEditor.exe` to build maps."
+   ],
+   "shots": []
+  },
+  {
+   "slug": "marchcraft",
+   "repo": "marchcraft",
+   "name": "Marchcraft",
+   "kind": "Game",
+   "tagline": "A blocky world that keeps its seasons.",
+   "gist": "A blocky voxel sandbox in Godot, with seasons, villages, other realms and sunlight that pours through stained glass.",
+   "lede": "A blocky voxel sandbox built in Godot, with a living world around the building.",
+   "overview": [
+    "Four seasons turn the forests gold and crimson and bring winter snow. Storm fronts roll in over the hills, meteorites fall in the night, and far terrain stretches out to 640 m, or 1 km on Ultra.",
+    "Hearthfolk villages trade for Glint. Two other realms, Cinderdeep and the Hollow, wait behind their gates, and the Marcher's Journal tells an eight-chapter story about the Sunwrights and the Starwyrm.",
+    "The soundtrack is composed by the game itself."
+   ],
+   "figures": [
+    {
+     "value": "0.20",
+     "label": "current version"
+    },
+    {
+     "value": "51",
+     "label": "achievements"
+    },
+    {
+     "value": "22",
+     "label": "enchantments"
+    },
+    {
+     "value": "4",
+     "label": "seasons"
+    }
+   ],
+   "features": [
+    {
+     "title": "Seasons and sky events",
+     "text": "Four seasons, storm fronts, falling meteorites and the rare Gloamfire Moon."
+    },
+    {
+     "title": "Glass and light",
+     "text": "Stained glass throws tinted light across the floor, and patterned panes join into one great window."
+    },
+    {
+     "title": "Villages and voyages",
+     "text": "Hearthfolk villagers live, work and trade. Rails and carts, boats, a Mistmane to ride and a Hearthhound for company."
+    },
+    {
+     "title": "Other realms",
+     "text": "Light an obsidian gate to reach Cinderdeep, or find a Star Vault and face the Starwyrm in the Hollow."
+    },
+    {
+     "title": "Wildlife",
+     "text": "Songbird flocks, diving hawks, owls, frogs, fish shoals, migrating herds, and eight rare glowing spirits."
+    },
+    {
+     "title": "Spark circuits",
+     "text": "Levers, buttons, pressure plates, relays, lamps and pistons for building machines."
+    },
+    {
+     "title": "Your way to play",
+     "text": "Peaceful, Easy, Normal or Hard for each world, creative tools, and a photo mode with depth of field and filters."
+    }
+   ],
+   "facts": [
+    {
+     "label": "Platform",
+     "value": "Windows"
+    },
+    {
+     "label": "Engine",
+     "value": "Godot 4.7"
+    },
+    {
+     "label": "Version",
+     "value": "0.20.2"
+    },
+    {
+     "label": "Status",
+     "value": "In development"
+    }
+   ],
+   "links": {},
+   "languages": {
+    "GDScript": 4031213,
+    "GDShader": 98638
+   },
+   "created": "2026-12-10T21:10:13Z",
+   "pushed": "2026-12-10T21:10:23Z",
+   "license": null,
+   "accent": [
+    "#e0b060",
+    "#8fc27a"
+   ],
+   "render": {
+    "type": 1,
+    "seed": 7.3,
+    "colA": "#2a4a2c",
+    "colB": "#6fa35a",
+    "colC": "#d9a441",
+    "colD": "#f3ead2",
+    "atmo": "#bfe0a8",
+    "atmoAmt": 0.6,
+    "light": [
+     -0.6,
+     0.4,
+     0.55
+    ],
+    "spin": 0.02,
+    "tilt": 0.2,
+    "ring": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "sky": {
+    "c1": "#7fa08a",
+    "c2": "#b08a5a",
+    "c3": "#e3d3a0",
+    "density": 0.42
+   },
+   "shot": {
+    "x": 0.86,
+    "y": 0.3,
+    "r": 0.44
+   },
+   "shotM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.34
+   },
+   "hero": {
+    "x": 0.73,
+    "y": 0.45,
+    "r": 0.33
+   },
+   "heroM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.34
+   },
+   "orbit": {},
+   "platform": "Windows · Godot 4.7",
+   "shelf": "download",
+   "status": "In development",
+   "shots": []
+  },
+  {
+   "slug": "hellswarm",
+   "repo": "hellswarm",
+   "name": "Hellswarm",
+   "kind": "Game",
+   "tagline": "The hive came back hotter.",
+   "gist": "A neon arcade shooter. Alien hive waves swoop in, lock into formation and dive at you. It's endless, and it gets hotter.",
+   "lede": "A neon arcade shooter in the spirit of the classic formation shooters. Alien hive waves swoop in, lock into formation and dive at you. *It's endless, and it gets hotter.*",
+   "overview": [
+    "Chain kills for up to an x8 multiplier, graze bullets for heat, and fill the bar to trigger MELTDOWN.",
+    "All sound and music is synthesised live with Web Audio. The whole game is a single `index.html` with no build step."
+   ],
+   "figures": [
+    {
+     "value": "x8",
+     "label": "top chain multiplier"
+    },
+    {
+     "value": "5",
+     "label": "waves between Hive Queens"
+    },
+    {
+     "value": "1",
+     "label": "file"
+    }
+   ],
+   "features": [
+    {
+     "title": "Endless waves",
+     "text": "With random modifiers: Hyperspeed, Armored, Barrage, Kamikaze, Gold Rush and Splitters."
+    },
+    {
+     "title": "The Hive Queen",
+     "text": "A boss every five waves, with three bullet-pattern phases."
+    },
+    {
+     "title": "Roguelite upgrades",
+     "text": "Pick one of three after wave 2 and after every boss."
+    },
+    {
+     "title": "Heat and MELTDOWN",
+     "text": "Chain kills, graze bullets, and fill the heat bar."
+    },
+    {
+     "title": "Pickups",
+     "text": "Spread, laser, homing missiles, shield, nova bombs and wingman drones."
+    },
+    {
+     "title": "Juice",
+     "text": "Bloom, particles, shockwaves, screen shake and hitstop."
+    }
+   ],
+   "facts": [
+    {
+     "label": "Platform",
+     "value": "Web browser, desktop and touch"
+    },
+    {
+     "label": "Built with",
+     "value": "HTML canvas, Web Audio"
+    },
+    {
+     "label": "Status",
+     "value": "Playable"
+    }
+   ],
+   "links": {
+    "repo": "https://github.com/VibratingCode/hellswarm",
+    "live": "https://vibratingcode.github.io/hellswarm/"
+   },
+   "languages": {
+    "HTML": 57249
+   },
+   "created": "2026-10-28T05:14:58Z",
+   "pushed": "2026-10-28T05:15:05Z",
+   "license": null,
+   "accent": [
+    "#ff6a48",
+    "#ff7a55"
+   ],
+   "render": {
+    "type": 5,
+    "seed": 9.2,
+    "colA": "#0d0607",
+    "colB": "#3a1015",
+    "colC": "#ff6a48",
+    "colD": "#ffb27a",
+    "atmo": "#ff7a55",
+    "atmoAmt": 0.4,
+    "light": [
+     -0.6,
+     0.4,
+     0.55
+    ],
+    "spin": 0.02,
+    "tilt": 0.2,
+    "ring": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "sky": {
+    "c1": "#a8524f",
+    "c2": "#7a4a7d",
+    "c3": "#e09a6a",
+    "density": 0.6
+   },
+   "shot": {
+    "x": 0.8,
+    "y": 0.8,
+    "r": 0.6
+   },
+   "shotM": {
+    "x": 0.5,
+    "y": 0.26,
+    "r": 0.4
+   },
+   "hero": {
+    "x": 0.73,
+    "y": 0.45,
+    "r": 0.33
+   },
+   "heroM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.34
+   },
+   "orbit": {},
+   "platform": "Browser",
+   "shelf": "play",
+   "status": "Playable",
+   "embed": true,
+   "controls": [
+    [
+     "Arrows / W A S D, or the mouse",
+     "Move"
+    ],
+    [
+     "Automatic",
+     "Fire"
+    ],
+    [
+     "Shift / X",
+     "Dash"
+    ],
+    [
+     "C",
+     "Nova bomb"
+    ],
+    [
+     "P / M",
+     "Pause / mute"
+    ],
+    [
+     "Touch",
+     "Drag to move; DASH and NOVA buttons"
+    ]
+   ],
+   "shots": [
+    {
+     "src": "assets/shots/hellswarm/01.webp",
+     "thumb": "assets/shots/hellswarm/01-t.webp",
+     "w": 602,
+     "h": 900,
+     "caption": "A Hive Queen fills the screen with a spiral of bullets",
+     "alt": "A Hive Queen fills the screen with a spiral of bullets"
+    },
+    {
+     "src": "assets/shots/hellswarm/02.webp",
+     "thumb": "assets/shots/hellswarm/02-t.webp",
+     "w": 602,
+     "h": 900,
+     "caption": "Wave 1: the hive locks into formation",
+     "alt": "Wave 1: the hive locks into formation"
+    },
+    {
+     "src": "assets/shots/hellswarm/03.webp",
+     "thumb": "assets/shots/hellswarm/03-t.webp",
+     "w": 602,
+     "h": 900,
+     "caption": "Wave 3 under the laser",
+     "alt": "Wave 3 under the laser"
+    },
+    {
+     "src": "assets/shots/hellswarm/04.webp",
+     "thumb": "assets/shots/hellswarm/04-t.webp",
+     "w": 602,
+     "h": 900,
+     "caption": "Forge an upgrade: pick one of three",
+     "alt": "Forge an upgrade: pick one of three"
+    },
+    {
+     "src": "assets/shots/hellswarm/05.webp",
+     "thumb": "assets/shots/hellswarm/05-t.webp",
+     "w": 602,
+     "h": 900,
+     "caption": "The title screen",
+     "alt": "The title screen"
+    }
+   ],
+   "cover": "assets/shots/hellswarm/cover.webp"
+  },
+  {
+   "slug": "sunarc-weather",
+   "repo": "sunarc-weather",
+   "name": "Sunarc Weather",
+   "kind": "App",
+   "tagline": "A sky that keeps the real hours.",
+   "gist": "A free and open-source weather app in one HTML file. No API keys, no accounts, no tracking, no build step.",
+   "lede": "A free and open-source weather app in one HTML file. No API keys, no accounts, no tracking, no build step.",
+   "overview": [
+    "The sky follows the real sunrise and sunset of the place you pick, and greys over with cloud cover.",
+    "The only things sent anywhere are the coordinates of the chosen place and your search text. Settings stay in your browser.",
+    "Not for life-safety decisions. Always follow official instructions."
+   ],
+   "figures": [
+    {
+     "value": "1",
+     "label": "HTML file"
+    },
+    {
+     "value": "0",
+     "label": "API keys or accounts"
+    },
+    {
+     "value": "7",
+     "label": "day outlook"
+    }
+   ],
+   "features": [
+    {
+     "title": "The forecast",
+     "text": "Live conditions, a 24-hour scrubber, 3-hourly chips, a 7-day outlook and detail tiles."
+    },
+    {
+     "title": "A sky that follows the sun",
+     "text": "Real sunrise and sunset for the place you pick, greying over with cloud cover."
+    },
+    {
+     "title": "Weather alerts",
+     "text": "Active National Weather Service warnings, watches and advisories for US locations, with full text and instructions."
+    },
+    {
+     "title": "Night mode",
+     "text": "Auto, Day or Night. Auto goes dark when your system is dark, or after sunset at the chosen place."
+    },
+    {
+     "title": "Places",
+     "text": "City or ZIP search, use my location, recent places, °F or °C, and an offline copy of the last forecast."
+    }
+   ],
+   "facts": [
+    {
+     "label": "Platform",
+     "value": "Web browser"
+    },
+    {
+     "label": "Data",
+     "value": "Open-Meteo; NOAA / National Weather Service"
+    },
+    {
+     "label": "Status",
+     "value": "Live"
+    }
+   ],
+   "links": {
+    "repo": "https://github.com/VibratingCode/sunarc-weather",
+    "live": "https://vibratingcode.github.io/sunarc-weather/"
+   },
+   "languages": {
+    "HTML": 60591
+   },
+   "created": "2026-12-21T04:45:07Z",
+   "pushed": "2026-12-21T04:45:12Z",
+   "license": "MIT",
+   "accent": [
+    "#ffd98a",
+    "#ffcf8a"
+   ],
+   "render": {
+    "type": 6,
+    "seed": 2.2,
+    "colA": "#7a3b12",
+    "colB": "#e59a3c",
+    "colC": "#ffd98a",
+    "colD": "#fff3d6",
+    "atmo": "#ffcf8a",
+    "atmoAmt": 0.8,
+    "light": [
+     -0.6,
+     0.4,
+     0.55
+    ],
+    "spin": 0.02,
+    "tilt": 0.2,
+    "ring": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "sky": {
+    "c1": "#caa56b",
+    "c2": "#b9805f",
+    "c3": "#e9d6b0",
+    "density": 0.5
+   },
+   "shot": {
+    "x": 0.74,
+    "y": 0.46,
+    "r": 0.2
+   },
+   "shotM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.24
+   },
+   "hero": {
+    "x": 0.73,
+    "y": 0.45,
+    "r": 0.33
+   },
+   "heroM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.34
+   },
+   "orbit": {},
+   "platform": "Browser",
+   "shelf": "apps",
+   "status": "Live",
+   "embed": true,
+   "shots": [
+    {
+     "src": "assets/shots/sunarc-weather/01.webp",
+     "thumb": "assets/shots/sunarc-weather/01-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "Dusk in Washington",
+     "alt": "Dusk in Washington"
+    },
+    {
+     "src": "assets/shots/sunarc-weather/02.webp",
+     "thumb": "assets/shots/sunarc-weather/02-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "Snow in Anchorage, with an active weather statement",
+     "alt": "Snow in Anchorage, with an active weather statement"
+    },
+    {
+     "src": "assets/shots/sunarc-weather/03.webp",
+     "thumb": "assets/shots/sunarc-weather/03-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "Light showers in Darwin",
+     "alt": "Light showers in Darwin"
+    },
+    {
+     "src": "assets/shots/sunarc-weather/04.webp",
+     "thumb": "assets/shots/sunarc-weather/04-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "The full page by day",
+     "alt": "The full page by day"
+    },
+    {
+     "src": "assets/shots/sunarc-weather/05.webp",
+     "thumb": "assets/shots/sunarc-weather/05-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "A winter storm warning, opened to its full text",
+     "alt": "A winter storm warning, opened to its full text"
+    }
+   ],
+   "cover": "assets/shots/sunarc-weather/cover.webp"
+  },
+  {
+   "slug": "fictionforge",
+   "repo": "FictionForge",
+   "name": "Fiction Forge",
+   "kind": "App",
+   "tagline": "Props for stories, campaigns and roleplay.",
+   "gist": "A three.js studio for fictional props: ID cards and passes, faction emblems, and posters and signs, rendered in real time.",
+   "lede": "A three.js studio for *fictional* props: ID cards and passes, faction emblems, and posters and signs, rendered in real time.",
+   "overview": [
+    "A main menu switches between three workshops, and each keeps its own work.",
+    "Cards print on paper, PVC, polycarbonate, metal, wood, carbon and glass, with finishes from laser engraving and foil to ageing and wear. A blacklight torch reveals UV ink.",
+    "Everything it makes is fictional. Machine-readable strips are decorative only."
+   ],
+   "figures": [
+    {
+     "value": "448",
+     "label": "drop-in presets"
+    },
+    {
+     "value": "109",
+     "label": "faction icons"
+    },
+    {
+     "value": "27",
+     "label": "poster templates"
+    },
+    {
+     "value": "3",
+     "label": "workshops"
+    }
+   ],
+   "features": [
+    {
+     "title": "Real-time 3D preview",
+     "text": "Physically based materials, holographic overlays, UV-ink reveal, lanyard pose, depth of field, bloom, 11 lighting environments and 14 backdrops."
+    },
+    {
+     "title": "ID cards and passes",
+     "text": "20 card templates and 448 drop-in presets: security patterns, holograms, frames, 200 rubber stamps and seals, and 95 full-side layouts."
+    },
+    {
+     "title": "Faction emblems",
+     "text": "109 vector icons, a procedural sigil generator, a tree-of-life generator, 32 emblems, 10 neon emblems and 12 flags, in brass, bronze, iron, enamel, leather, twill or slate."
+    },
+    {
+     "title": "Posters and signs",
+     "text": "27 fictional templates: workplace-safety signs, propaganda and notices, and infographics."
+    },
+    {
+     "title": "A flat editor",
+     "text": "Layers, multi-select, align and distribute, snapping, guides, undo and redo."
+    },
+    {
+     "title": "Identity generator",
+     "text": "Fills a card with a random fictional person."
+    }
+   ],
+   "facts": [
+    {
+     "label": "Platform",
+     "value": "Web browser"
+    },
+    {
+     "label": "Built with",
+     "value": "three.js"
+    },
+    {
+     "label": "Status",
+     "value": "Live"
+    }
+   ],
+   "links": {
+    "repo": "https://github.com/VibratingCode/FictionForge",
+    "live": "https://vibratingcode.github.io/FictionForge/"
+   },
+   "languages": {
+    "HTML": 840163,
+    "JavaScript": 91066,
+    "Python": 1611
+   },
+   "created": "2026-11-17T16:59:18Z",
+   "pushed": "2026-11-29T00:46:31Z",
+   "license": null,
+   "accent": [
+    "#e3c9b8",
+    "#e8c4b0"
+   ],
+   "render": {
+    "type": 3,
+    "seed": 5.5,
+    "colA": "#3b2a33",
+    "colB": "#a67f86",
+    "colC": "#e3c9b8",
+    "colD": "#f2e2cf",
+    "atmo": "#e8c4b0",
+    "atmoAmt": 0.4,
+    "light": [
+     -0.6,
+     0.4,
+     0.55
+    ],
+    "spin": 0.02,
+    "tilt": 0.35,
+    "ring": [
+     1.38,
+     2.2,
+     1.22,
+     0.7
+    ]
+   },
+   "sky": {
+    "c1": "#b08a9a",
+    "c2": "#8d7fb0",
+    "c3": "#e6cfae",
+    "density": 0.6
+   },
+   "shot": {
+    "x": 0.74,
+    "y": 0.5,
+    "r": 0.2
+   },
+   "shotM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.2
+   },
+   "hero": {
+    "x": 0.73,
+    "y": 0.45,
+    "r": 0.22
+   },
+   "heroM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.22
+   },
+   "orbit": {},
+   "platform": "Browser",
+   "shelf": "apps",
+   "status": "Live",
+   "embed": true,
+   "shots": [
+    {
+     "src": "assets/shots/fictionforge/01.webp",
+     "thumb": "assets/shots/fictionforge/01-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "An ID card in the flat editor",
+     "alt": "An ID card in the flat editor"
+    },
+    {
+     "src": "assets/shots/fictionforge/02.webp",
+     "thumb": "assets/shots/fictionforge/02-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "A faction emblem in brass",
+     "alt": "A faction emblem in brass"
+    },
+    {
+     "src": "assets/shots/fictionforge/03.webp",
+     "thumb": "assets/shots/fictionforge/03-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "A propaganda poster on aged paper",
+     "alt": "A propaganda poster on aged paper"
+    },
+    {
+     "src": "assets/shots/fictionforge/04.webp",
+     "thumb": "assets/shots/fictionforge/04-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "The same card under the UV torch",
+     "alt": "The same card under the UV torch"
+    },
+    {
+     "src": "assets/shots/fictionforge/05.webp",
+     "thumb": "assets/shots/fictionforge/05-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "A wanted poster",
+     "alt": "A wanted poster"
+    },
+    {
+     "src": "assets/shots/fictionforge/06.webp",
+     "thumb": "assets/shots/fictionforge/06-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "A neon poster",
+     "alt": "A neon poster"
+    },
+    {
+     "src": "assets/shots/fictionforge/07.webp",
+     "thumb": "assets/shots/fictionforge/07-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "A workplace-safety sign",
+     "alt": "A workplace-safety sign"
+    },
+    {
+     "src": "assets/shots/fictionforge/08.webp",
+     "thumb": "assets/shots/fictionforge/08-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "The main menu: three workshops",
+     "alt": "The main menu: three workshops"
+    }
+   ],
+   "cover": "assets/shots/fictionforge/cover.webp"
+  },
+  {
+   "slug": "world-manager",
+   "repo": "world-manager",
+   "name": "World Manager",
+   "kind": "App",
+   "tagline": "A planet to explore, sculpt, paint and settle.",
+   "gist": "A self-contained web app for running a fictional colony world: a generated planet, its people, its lore and an endless timeline.",
+   "lede": "A self-contained web app for running a fictional colony world: a generated planet you can explore, sculpt, paint and settle.",
+   "overview": [
+    "It opens on your planet: the real terrain of the world on the map, drawn live on a globe with cloud, sunlight and air.",
+    "Characters have HP, stats, afflictions and blessings, inventories, magic and relationships. A codex holds lore, quests and session logs, and the timeline is counted from 0 CS, Colony Standard.",
+    "Everything lives in `index.html`. Once it has opened, it keeps working without a connection. It is built for Firefox on a PC with a mouse and keyboard."
+   ],
+   "figures": [
+    {
+     "value": "0 CS",
+     "label": "where the timeline starts"
+    },
+    {
+     "value": "1",
+     "label": "file holds the whole app"
+    }
+   ],
+   "features": [
+    {
+     "title": "Map",
+     "text": "Explore the generated planet, then place, sculpt, paint, stamp and measure. Places open under their own town plan or dungeon map."
+    },
+    {
+     "title": "People",
+     "text": "One person at a time: vitals, items, magic and more, with the rest of the party along the bottom."
+    },
+    {
+     "title": "Time",
+     "text": "A rail running down the screen. Drag or scroll to move through time, from days to aeons."
+    },
+    {
+     "title": "Codex",
+     "text": "Lore, quests and session logs that open like a page, under the planet."
+    },
+    {
+     "title": "Ships",
+     "text": "Deck plans built from modules, deck by deck."
+    },
+    {
+     "title": "Works offline",
+     "text": "Installable, with a service worker that caches the app."
+    }
+   ],
+   "facts": [
+    {
+     "label": "Platform",
+     "value": "Web browser (built for Firefox), installable"
+    },
+    {
+     "label": "Built with",
+     "value": "A single HTML file"
+    },
+    {
+     "label": "Status",
+     "value": "Live"
+    }
+   ],
+   "links": {
+    "repo": "https://github.com/VibratingCode/world-manager",
+    "live": "https://vibratingcode.github.io/world-manager/"
+   },
+   "languages": {
+    "HTML": 1402208,
+    "JavaScript": 1652
+   },
+   "created": "2026-10-28T01:43:32Z",
+   "pushed": "2026-11-02T23:47:16Z",
+   "license": null,
+   "accent": [
+    "#c9b98f",
+    "#7fb4ff"
+   ],
+   "render": {
+    "type": 1,
+    "seed": 6.1,
+    "colA": "#0c2238",
+    "colB": "#3f6b4f",
+    "colC": "#c9b98f",
+    "colD": "#ffffff",
+    "atmo": "#7fb4ff",
+    "atmoAmt": 0.6,
+    "light": [
+     -0.6,
+     0.4,
+     0.55
+    ],
+    "spin": 0.02,
+    "tilt": 0.2,
+    "ring": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "sky": {
+    "c1": "#6f95c9",
+    "c2": "#7fb3ae",
+    "c3": "#d9c9a3",
+    "density": 0.55
+   },
+   "shot": {
+    "x": 0.86,
+    "y": 0.3,
+    "r": 0.44
+   },
+   "shotM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.34
+   },
+   "hero": {
+    "x": 0.73,
+    "y": 0.45,
+    "r": 0.33
+   },
+   "heroM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.34
+   },
+   "orbit": {},
+   "platform": "Browser",
+   "shelf": "apps",
+   "status": "Live",
+   "embed": true,
+   "controls": [
+    [
+     "0 or M",
+     "Back to the menu"
+    ],
+    [
+     "Drag",
+     "Turn the globe, or move through time"
+    ],
+    [
+     "Ctrl + scroll",
+     "Zoom the timeline from days to aeons"
+    ]
+   ],
+   "shots": [
+    {
+     "src": "assets/shots/world-manager/01.webp",
+     "thumb": "assets/shots/world-manager/01-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "Home: the planet, turning on its axis",
+     "alt": "Home: the planet, turning on its axis"
+    },
+    {
+     "src": "assets/shots/world-manager/02.webp",
+     "thumb": "assets/shots/world-manager/02-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "The whole world on the map",
+     "alt": "The whole world on the map"
+    },
+    {
+     "src": "assets/shots/world-manager/03.webp",
+     "thumb": "assets/shots/world-manager/03-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "A town plan",
+     "alt": "A town plan"
+    },
+    {
+     "src": "assets/shots/world-manager/04.webp",
+     "thumb": "assets/shots/world-manager/04-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "Walking a street of the capital",
+     "alt": "Walking a street of the capital"
+    },
+    {
+     "src": "assets/shots/world-manager/05.webp",
+     "thumb": "assets/shots/world-manager/05-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "A ship's deck plan",
+     "alt": "A ship's deck plan"
+    },
+    {
+     "src": "assets/shots/world-manager/06.webp",
+     "thumb": "assets/shots/world-manager/06-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "A dungeon map",
+     "alt": "A dungeon map"
+    },
+    {
+     "src": "assets/shots/world-manager/07.webp",
+     "thumb": "assets/shots/world-manager/07-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "On foot in a tropical forest",
+     "alt": "On foot in a tropical forest"
+    },
+    {
+     "src": "assets/shots/world-manager/08.webp",
+     "thumb": "assets/shots/world-manager/08-t.webp",
+     "w": 1440,
+     "h": 900,
+     "caption": "Settlements, routes and a river",
+     "alt": "Settlements, routes and a river"
+    }
+   ],
+   "cover": "assets/shots/world-manager/cover.webp"
+  },
+  {
+   "slug": "ghostpip",
+   "repo": "GhostPiP",
+   "name": "Ghost PiP",
+   "kind": "Tool",
+   "tagline": "Picture-in-picture your mouse passes straight through.",
+   "gist": "Click-through picture-in-picture for any window on Windows. Keep watching while you play or work underneath it.",
+   "lede": "Click-through picture-in-picture for *any* window on Windows 10 and 11.",
+   "overview": [
+    "Ghost PiP mirrors a live window (a video, a stream, a call) into a borderless, always-on-top overlay that your mouse passes straight through.",
+    "Make it as see-through as you like, trim it to just the part you care about, and keep watching while you play or work underneath it.",
+    "Version 2 is a rewrite in C# and WPF on .NET 10: one exe."
+   ],
+   "figures": [
+    {
+     "value": "2.0",
+     "label": "a full rewrite"
+    },
+    {
+     "value": "1",
+     "label": "exe"
+    }
+   ],
+   "features": [
+    {
+     "title": "A gallery of live previews",
+     "text": "Pick a window from live previews, with search and keyboard control."
+    },
+    {
+     "title": "As many mirrors as you like",
+     "text": "Each with its own settings. Crop, size and position are remembered per site or app."
+    },
+    {
+     "title": "A live crop editor",
+     "text": "Live video behind the crop frame, ratio presets, and Find video to tighten to the video's edges."
+    },
+    {
+     "title": "Media and sound",
+     "text": "A mini-player with title, artwork and progress bar, plus per-app volume and mute."
+    },
+    {
+     "title": "Rebindable hotkeys",
+     "text": "They work from anywhere, including in-game, with conflict warnings."
+    },
+    {
+     "title": "Quiet behaviours",
+     "text": "Fade on hover, hide when its window is in front, hide from screen capture, tray icon, start with Windows."
+    }
+   ],
+   "facts": [
+    {
+     "label": "Platform",
+     "value": "Windows 10 / 11"
+    },
+    {
+     "label": "Built with",
+     "value": "C#, WPF, .NET 10"
+    },
+    {
+     "label": "Version",
+     "value": "2.0"
+    }
+   ],
+   "links": {
+    "repo": "https://github.com/VibratingCode/GhostPiP"
+   },
+   "languages": {
+    "C#": 235263,
+    "Python": 2479,
+    "Batchfile": 317
+   },
+   "created": "2026-10-28T03:20:24Z",
+   "pushed": "2026-11-01T06:10:19Z",
+   "license": null,
+   "accent": [
+    "#dfe6f5",
+    "#c4d0f0"
+   ],
+   "render": {
+    "type": 4,
+    "seed": 1.9,
+    "colA": "#1a2030",
+    "colB": "#8f9fc4",
+    "colC": "#dfe6f5",
+    "colD": "#ffffff",
+    "atmo": "#c4d0f0",
+    "atmoAmt": 0.7,
+    "light": [
+     -0.6,
+     0.4,
+     0.55
+    ],
+    "spin": 0.02,
+    "tilt": 0.2,
+    "ring": [
+     1.5,
+     1.95,
+     1.3,
+     0.35
+    ]
+   },
+   "sky": {
+    "c1": "#9aa7cf",
+    "c2": "#b5a9d6",
+    "c3": "#dfe3ee",
+    "density": 0.5
+   },
+   "shot": {
+    "x": 0.74,
+    "y": 0.5,
+    "r": 0.2
+   },
+   "shotM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.2
+   },
+   "hero": {
+    "x": 0.73,
+    "y": 0.45,
+    "r": 0.22
+   },
+   "heroM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.22
+   },
+   "orbit": {},
+   "platform": "Windows 10/11",
+   "shelf": "apps",
+   "status": "Version 2.0",
+   "controls": [
+    [
+     "Ctrl + Alt + ↑ / ↓",
+     "Opacity up / down"
+    ],
+    [
+     "Ctrl + Alt + = / −",
+     "Bigger / smaller"
+    ],
+    [
+     "Ctrl + Alt + Space",
+     "Play / pause"
+    ],
+    [
+     "Ctrl + Alt + L",
+     "Unlock to drag and resize"
+    ],
+    [
+     "Ctrl + Alt + N",
+     "Float the window you're in"
+    ],
+    [
+     "Ctrl + Alt + G",
+     "Hide / show all mirrors"
+    ]
+   ],
+   "run": [
+    "Install the .NET 10 Desktop Runtime.",
+    "Run `GhostPiP.exe`. `GhostPiP.exe youtube` floats the first window whose title contains that word."
+   ],
+   "run_note": "To build it yourself you need the .NET 10 SDK; run `build.cmd`.",
+   "shots": []
+  }
+ ]
+}

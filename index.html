@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VibratingCode — games, tools and small worlds</title>
+<meta name="description" content="Games, tools and small worlds by VibratingCode. See them, play the ones that run in a browser, and read the source on GitHub.">
+<meta name="theme-color" content="#05060a">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://vibratingcode.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VibratingCode">
+<meta property="og:title" content="VibratingCode — games, tools and small worlds">
+<meta property="og:description" content="Games, tools and small worlds by VibratingCode. See them, play the ones that run in a browser, and read the source on GitHub.">
+<meta property="og:url" content="https://vibratingcode.github.io/">
+<meta property="og:image" content="https://vibratingcode.github.io/assets/shots/world-manager/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=cormorant-garamond:300,300i,400,400i,500|hanken-grotesk:300,400,500|dm-mono:300,400&display=swap">
+<link rel="stylesheet" href="assets/css/atlas.css?v=b337eca554">
+<script>(function(d){var c=d.className.replace('no-js','js');try{var m=localStorage.getItem('atlas-motion');if(m?m==='off':matchMedia('(prefers-reduced-motion: reduce)').matches)c+=' still'}catch(e){}d.className=c})(document.documentElement)</script>
+<script type="module" src="assets/js/app.js?v=b337eca554"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "VibratingCode", "url": "https://vibratingcode.github.io/", "description": "Games, tools and small worlds by VibratingCode. See them, play the ones that run in a browser, and read the source on GitHub.", "author": {"@type": "Person", "name": "VibratingCode", "url": "https://github.com/VibratingCode"}}</script>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<div id="app" data-page="atlas" data-root="">
+<header class="mast">
+  <a class="mast__mark" href="./" aria-label="VibratingCode, home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><circle cx="12" cy="12" r="3.1" fill="currentColor" stroke="none"/><ellipse class="orbit" cx="12" cy="12" rx="10.5" ry="4.2" transform="rotate(-24 12 12)" opacity=".75"/></svg><span>VibratingCode</span></a>
+  <nav class="mast__nav" aria-label="Site">
+    <a href="#play">Play</a>
+    <a href="#index">Index</a>
+    <a href="https://github.com/VibratingCode" target="_blank" rel="noopener">GitHub<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <section class="first-light" aria-labelledby="first-light-title">
+    <div class="first-light__title">
+      <p class="label" data-reveal data-at="2100">VibratingCode <i>·</i> Games <i>·</i> Tools <i>·</i> Small worlds</p>
+      <h1 class="display" id="first-light-title" data-reveal data-at="2500">An atlas of <em>small worlds</em></h1>
+      <p class="first-light__sub" data-reveal data-at="3500">Eight projects. Several of them run right here, in your browser.</p>
+    </div>
+    <a class="cue" href="#featured" data-reveal data-at="4500"><span>Browse</span><span class="cue__line" aria-hidden="true"></span></a>
+  </section>
+
+  <section class="spotlight" id="featured" aria-labelledby="featured-title" style="--w-a:#d9dbe0;--w-b:#cfd3da">
+    <div class="spotlight__stage" data-reveal>
+    <div class="stage" data-stage data-auto>
+      <div class="stage__screen" data-screen>
+        <img class="stage__img" data-main src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_jdam.jpg" alt="A JDAM going off in a crowd on the thermal camera" decoding="async">
+        
+      </div>
+      <div class="stage__bar">
+        <p class="stage__cap" data-cap>A JDAM going off in a crowd on the thermal camera</p>
+        <span class="stage__tools">
+          <button class="stage__tool" type="button" data-full hidden>Full screen</button>
+          <button class="stage__tool" type="button" data-stop hidden>Close</button>
+          <span class="stage__count" data-count aria-hidden="true">1 / 8</span>
+        </span>
+      </div>
+      <div class="stage__thumbs" role="group" aria-label="Screenshots of Gunship: Overwatch">
+        <button class="thumb is-on" type="button" data-shot="0" data-src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_jdam.jpg" data-cap="A JDAM going off in a crowd on the thermal camera" aria-pressed="true" aria-label="Screenshot 1 of 8: A JDAM going off in a crowd on the thermal camera"><img src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_jdam.jpg" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="1" data-src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_thermal.jpg" data-cap="The thermal imager: a crowd on a city street" aria-pressed="false" aria-label="Screenshot 2 of 8: The thermal imager: a crowd on a city street"><img src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_thermal.jpg" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="2" data-src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_colour_tv.jpg" data-cap="The same fight on the colour TV camera" aria-pressed="false" aria-label="Screenshot 3 of 8: The same fight on the colour TV camera"><img src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_colour_tv.jpg" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="3" data-src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_night.jpg" data-cap="The city at night on the colour camera" aria-pressed="false" aria-label="Screenshot 4 of 8: The city at night on the colour camera"><img src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_night.jpg" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="4" data-src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_moab.jpg" data-cap="A MOAB&#x27;s shock ring crossing the city" aria-pressed="false" aria-label="Screenshot 5 of 8: A MOAB&#x27;s shock ring crossing the city"><img src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_moab.jpg" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="5" data-src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_causeway.jpg" data-cap="AO Causeway: a fort on an island with five bridges" aria-pressed="false" aria-label="Screenshot 6 of 8: AO Causeway: a fort on an island with five bridges"><img src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_causeway.jpg" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="6" data-src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_starfall.jpg" data-cap="AO Starfall: an observatory in an impact crater" aria-pressed="false" aria-label="Screenshot 7 of 8: AO Starfall: an observatory in an impact crater"><img src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_starfall.jpg" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="7" data-src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_armory.jpg" data-cap="The armory in the prep between waves" aria-pressed="false" aria-label="Screenshot 8 of 8: The armory in the prep between waves"><img src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_armory.jpg" alt="" loading="lazy" decoding="async"></button>
+      </div>
+    </div>
+    </div>
+    <div class="spotlight__info">
+      <p class="label" data-reveal>Featured <i>·</i> Game <i>·</i> Windows · Godot 4.7</p>
+      <h2 class="spotlight__title" id="featured-title" data-reveal style="--i:1"><a href="worlds/gunshipgame/">Gunship: Overwatch</a></h2>
+      <p class="tagline" data-reveal style="--i:2">Hold the last refuge from above.</p>
+      <p class="spotlight__gist" data-reveal style="--i:3">A thermal-camera horde defence. You are the sensor operator of an AC-130 orbiting the last safe place in a dead city, with up to 80,000 infected walking toward it.</p>
+      <p class="actions" data-reveal style="--i:4"><a class="btn btn--light" href="worlds/gunshipgame/">See the game <span class="arrow" aria-hidden="true">→</span></a><a class="btn" href="https://github.com/VibratingCode/Gunshipgame" target="_blank" rel="noopener">Source on GitHub <span class="arrow arrow--out" aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+    </div>
+  </section>
+
+  <section class="shelf" id="play" aria-labelledby="shelf-play">
+    <div class="shelf__head">
+      <h2 class="shelf__title" id="shelf-play" data-reveal>Play in your browser</h2>
+      <p class="shelf__note" data-reveal style="--i:1">No install. Press play.</p>
+    </div>
+    <ul class="cards">
+      <li class="card" data-reveal style="--i:0;--w-a:#ff6a48">
+        <a href="worlds/hellswarm/" data-card="hellswarm">
+          <span class="card__cover"><img src="assets/shots/hellswarm/cover.webp" alt="" width="960" height="600" loading="lazy" decoding="async"><span class="card__badge">Plays in your browser</span></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">Hellswarm</span>
+              <span class="card__tag">The hive came back hotter.</span>
+              <span class="label">Game <i>·</i> Browser</span>
+            </span>
+            <span class="card__emblem" data-emblem="hellswarm" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <section class="shelf" id="download" aria-labelledby="shelf-download">
+    <div class="shelf__head">
+      <h2 class="shelf__title" id="shelf-download" data-reveal>Games to download</h2>
+      <p class="shelf__note" data-reveal style="--i:1">Run from source on Windows.</p>
+    </div>
+    <ul class="cards">
+      <li class="card" data-reveal style="--i:0;--w-a:#d9dbe0">
+        <a href="worlds/gunshipgame/" data-card="gunshipgame">
+          <span class="card__cover"><img src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_jdam.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">Gunship: Overwatch</span>
+              <span class="card__tag">Hold the last refuge from above.</span>
+              <span class="label">Game <i>·</i> Windows · Godot 4.7</span>
+            </span>
+            <span class="card__emblem" data-emblem="gunshipgame" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+      <li class="card" data-reveal style="--i:1;--w-a:#7fd6a6">
+        <a href="worlds/xenohold/" data-card="xenohold">
+          <span class="card__cover"><span class="blank" style="--o-a:#07110d;--o-b:#1f4a3a;--o-c:#7fd6a6"><span class="blank__orb"></span><span class="blank__note">No screenshots yet</span></span></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">Xenohold</span>
+              <span class="card__tag">Hold the line, buy the doors, survive the hive.</span>
+              <span class="label">Game <i>·</i> Windows · Three.js</span>
+            </span>
+            <span class="card__emblem" data-emblem="xenohold" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+      <li class="card" data-reveal style="--i:2;--w-a:#e0b060">
+        <a href="worlds/marchcraft/" data-card="marchcraft">
+          <span class="card__cover"><span class="blank" style="--o-a:#2a4a2c;--o-b:#6fa35a;--o-c:#d9a441"><span class="blank__orb"></span><span class="blank__note">No screenshots yet</span></span></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">Marchcraft</span>
+              <span class="card__tag">A blocky world that keeps its seasons.</span>
+              <span class="label">Game <i>·</i> Windows · Godot 4.7</span>
+            </span>
+            <span class="card__emblem" data-emblem="marchcraft" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <section class="shelf" id="apps" aria-labelledby="shelf-apps">
+    <div class="shelf__head">
+      <h2 class="shelf__title" id="shelf-apps" data-reveal>Apps and tools</h2>
+      
+    </div>
+    <ul class="cards">
+      <li class="card" data-reveal style="--i:0;--w-a:#ffd98a">
+        <a href="worlds/sunarc-weather/" data-card="sunarc-weather">
+          <span class="card__cover"><img src="assets/shots/sunarc-weather/cover.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">Sunarc Weather</span>
+              <span class="card__tag">A sky that keeps the real hours.</span>
+              <span class="label">App <i>·</i> Browser</span>
+            </span>
+            <span class="card__emblem" data-emblem="sunarc-weather" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+      <li class="card" data-reveal style="--i:1;--w-a:#e3c9b8">
+        <a href="worlds/fictionforge/" data-card="fictionforge">
+          <span class="card__cover"><img src="assets/shots/fictionforge/cover.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">Fiction Forge</span>
+              <span class="card__tag">Props for stories, campaigns and roleplay.</span>
+              <span class="label">App <i>·</i> Browser</span>
+            </span>
+            <span class="card__emblem" data-emblem="fictionforge" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+      <li class="card" data-reveal style="--i:2;--w-a:#c9b98f">
+        <a href="worlds/world-manager/" data-card="world-manager">
+          <span class="card__cover"><img src="assets/shots/world-manager/cover.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">World Manager</span>
+              <span class="card__tag">A planet to explore, sculpt, paint and settle.</span>
+              <span class="label">App <i>·</i> Browser</span>
+            </span>
+            <span class="card__emblem" data-emblem="world-manager" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+      <li class="card" data-reveal style="--i:3;--w-a:#dfe6f5">
+        <a href="worlds/ghostpip/" data-card="ghostpip">
+          <span class="card__cover"><span class="blank" style="--o-a:#1a2030;--o-b:#8f9fc4;--o-c:#dfe6f5"><span class="blank__orb"></span><span class="blank__note">No screenshots yet</span></span></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">Ghost PiP</span>
+              <span class="card__tag">Picture-in-picture your mouse passes straight through.</span>
+              <span class="label">Tool <i>·</i> Windows 10/11</span>
+            </span>
+            <span class="card__emblem" data-emblem="ghostpip" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="system" id="index" aria-labelledby="system-title">
+    <div class="system__head">
+      <p class="label" data-reveal>Index</p>
+      <h2 class="system__title" id="system-title" data-reveal style="--i:1">The system, <em>entire</em></h2>
+      <p class="system__lede" data-reveal style="--i:2">Every project in one place, each on its own orbit.</p>
+    </div>
+    <div class="orrery" aria-hidden="true"></div>
+    <ol class="catalogue">
+        <li class="catalogue__row" data-reveal><a href="worlds/gunshipgame/" data-world-link="gunshipgame" style="--row-a:#d9dbe0">
+          <span class="catalogue__no">01</span>
+          <span class="catalogue__name">Gunship: Overwatch</span>
+          <span class="catalogue__meta catalogue__meta--class">Game <i>·</i> Windows · Godot 4.7</span>
+          <span class="catalogue__meta catalogue__meta--made">GDScript · GDShader</span>
+          <span class="catalogue__meta catalogue__meta--when"><time datetime="2026-12-22T20:48:57Z" data-live="pushed" data-repo="Gunshipgame" data-format="short">Dec 2026</time></span>
+          <span class="catalogue__go" aria-hidden="true">→</span>
+        </a></li>
+        <li class="catalogue__row" data-reveal><a href="worlds/xenohold/" data-world-link="xenohold" style="--row-a:#7fd6a6">
+          <span class="catalogue__no">02</span>
+          <span class="catalogue__name">Xenohold</span>
+          <span class="catalogue__meta catalogue__meta--class">Game <i>·</i> Windows · Three.js</span>
+          <span class="catalogue__meta catalogue__meta--made">JavaScript · CSS</span>
+          <span class="catalogue__meta catalogue__meta--when"><time datetime="2026-10-28T03:32:20Z" data-live="pushed" data-repo="xenohold" data-format="short">Oct 2026</time></span>
+          <span class="catalogue__go" aria-hidden="true">→</span>
+        </a></li>
+        <li class="catalogue__row" data-reveal><a href="worlds/marchcraft/" data-world-link="marchcraft" style="--row-a:#e0b060">
+          <span class="catalogue__no">03</span>
+          <span class="catalogue__name">Marchcraft</span>
+          <span class="catalogue__meta catalogue__meta--class">Game <i>·</i> Windows · Godot 4.7</span>
+          <span class="catalogue__meta catalogue__meta--made">GDScript</span>
+          <span class="catalogue__meta catalogue__meta--when"><time datetime="2026-12-10T21:10:23Z" data-live="pushed" data-repo="marchcraft" data-format="short">Dec 2026</time></span>
+          <span class="catalogue__go" aria-hidden="true">→</span>
+        </a></li>
+        <li class="catalogue__row" data-reveal><a href="worlds/hellswarm/" data-world-link="hellswarm" style="--row-a:#ff6a48">
+          <span class="catalogue__no">04</span>
+          <span class="catalogue__name">Hellswarm</span>
+          <span class="catalogue__meta catalogue__meta--class">Game <i>·</i> Browser</span>
+          <span class="catalogue__meta catalogue__meta--made">HTML</span>
+          <span class="catalogue__meta catalogue__meta--when"><time datetime="2026-10-28T05:15:05Z" data-live="pushed" data-repo="hellswarm" data-format="short">Oct 2026</time></span>
+          <span class="catalogue__go" aria-hidden="true">→</span>
+        </a></li>
+        <li class="catalogue__row" data-reveal><a href="worlds/sunarc-weather/" data-world-link="sunarc-weather" style="--row-a:#ffd98a">
+          <span class="catalogue__no">05</span>
+          <span class="catalogue__name">Sunarc Weather</span>
+          <span class="catalogue__meta catalogue__meta--class">App <i>·</i> Browser</span>
+          <span class="catalogue__meta catalogue__meta--made">HTML</span>
+          <span class="catalogue__meta catalogue__meta--when"><time datetime="2026-12-21T04:45:12Z" data-live="pushed" data-repo="sunarc-weather" data-format="short">Dec 2026</time></span>
+          <span class="catalogue__go" aria-hidden="true">→</span>
+        </a></li>
+        <li class="catalogue__row" data-reveal><a href="worlds/fictionforge/" data-world-link="fictionforge" style="--row-a:#e3c9b8">
+          <span class="catalogue__no">06</span>
+          <span class="catalogue__name">Fiction Forge</span>
+          <span class="catalogue__meta catalogue__meta--class">App <i>·</i> Browser</span>
+          <span class="catalogue__meta catalogue__meta--made">HTML · JavaScript</span>
+          <span class="catalogue__meta catalogue__meta--when"><time datetime="2026-11-29T00:46:31Z" data-live="pushed" data-repo="FictionForge" data-format="short">Nov 2026</time></span>
+          <span class="catalogue__go" aria-hidden="true">→</span>
+        </a></li>
+        <li class="catalogue__row" data-reveal><a href="worlds/world-manager/" data-world-link="world-manager" style="--row-a:#c9b98f">
+          <span class="catalogue__no">07</span>
+          <span class="catalogue__name">World Manager</span>
+          <span class="catalogue__meta catalogue__meta--class">App <i>·</i> Browser</span>
+          <span class="catalogue__meta catalogue__meta--made">HTML</span>
+          <span class="catalogue__meta catalogue__meta--when"><time datetime="2026-11-02T23:47:16Z" data-live="pushed" data-repo="world-manager" data-format="short">Nov 2026</time></span>
+          <span class="catalogue__go" aria-hidden="true">→</span>
+        </a></li>
+        <li class="catalogue__row" data-reveal><a href="worlds/ghostpip/" data-world-link="ghostpip" style="--row-a:#dfe6f5">
+          <span class="catalogue__no">08</span>
+          <span class="catalogue__name">Ghost PiP</span>
+          <span class="catalogue__meta catalogue__meta--class">Tool <i>·</i> Windows 10/11</span>
+          <span class="catalogue__meta catalogue__meta--made">C#</span>
+          <span class="catalogue__meta catalogue__meta--when"><time datetime="2026-11-01T06:10:19Z" data-live="pushed" data-repo="GhostPiP" data-format="short">Nov 2026</time></span>
+          <span class="catalogue__go" aria-hidden="true">→</span>
+        </a></li>
+    </ol>
+  </section>
+</main>
+<footer class="colophon">
+  <p>The screenshots are the real thing. The sky and the planets behind them are drawn live in your browser.</p>
+  <div class="colophon__set">
+    <a href="https://github.com/VibratingCode" target="_blank" rel="noopener">github.com/VibratingCode<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+    <span>Set in Cormorant Garamond, Hanken Grotesk and DM Mono.</span>
+  </div>
+  <button class="motion" type="button" aria-pressed="false" data-motion>Motion</button>
+</footer>
+</div>
+<div class="sr-only" id="announcer" aria-live="polite" aria-atomic="true"></div>
+<noscript><style>[data-reveal]{opacity:1!important;transform:none!important;filter:none!important}</style></noscript>
+</body>
+</html>

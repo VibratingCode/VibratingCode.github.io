@@ -21,7 +21,7 @@
   "cue": "Have a look",
   "index_label": "Index",
   "index_title": "Everything, *in one place*",
-  "index_lede": "All eight projects, each on its own orbit.",
+  "index_lede": "All eleven projects, each on its own orbit.",
   "sky": {
    "void": "#05060a",
    "c1": "#7f8fb8",
@@ -60,7 +60,7 @@
    {
     "id": "download",
     "title": "Games to download",
-    "note": "Run from source on Windows."
+    "note": "Made for Windows."
    },
    {
     "id": "apps",
@@ -70,6 +70,648 @@
   ]
  },
  "worlds": [
+  {
+   "slug": "carrion-shift",
+   "repo": "carrion-shift",
+   "name": "Carrion Shift",
+   "kind": "Game",
+   "tagline": "Clock in. Clean up. *Mind the blood.*",
+   "gist": "A gory isometric horde shooter in the spirit of the old Alien Shooter games: high-poly monsters, a lot of them, and blood that stays on the floor.",
+   "lede": "Sublevel nine stopped answering. You have one pistol, a bad contract, and several thousand things between you and the lift.",
+   "overview": [
+    "Fight down through five sectors to the thing that lays the eggs, or hold a generator with five survivors who build, heal, trade and shoot beside you.",
+    "Two stranger places wait off the main road: Ändlös, a furniture store that never ends, and the yellow rooms, where one thing hunts by ear and another only moves when you look away.",
+    "Very gory. Gore can be turned down, and the blood can be any colour you like."
+   ],
+   "figures": [
+    {
+     "value": "24",
+     "label": "guns, each its own model"
+    },
+    {
+     "value": "13",
+     "label": "kinds of monster"
+    },
+    {
+     "value": "5",
+     "label": "ways to play"
+    },
+    {
+     "value": "5",
+     "label": "crew to keep alive"
+    }
+   ],
+   "features": [
+    {
+     "title": "Monsters with tactics",
+     "text": "They cut you off, spread out around you, and take the way you are not watching."
+    },
+    {
+     "title": "Guns that feel different",
+     "text": "From a service pistol to laser, plasma, ion and magma. The Orb Rifle needs no ammunition: every shot takes 10 of your health."
+    },
+    {
+     "title": "A crew worth saving",
+     "text": "Osk trades, Tamsin heals, Brill builds, Dov and Marl shoot. Train them, give them orders, and rest between waves."
+    },
+    {
+     "title": "Three ways to see it",
+     "text": "From above, over the shoulder or in first person."
+    },
+    {
+     "title": "Loadouts to earn",
+     "text": "Sidearms, guns, artifacts, armour and turrets, each unlocked by a feat of its own."
+    },
+    {
+     "title": "A launcher that keeps up",
+     "text": "Pick any version and press play. It fetches only what changed."
+    }
+   ],
+   "facts": [
+    {
+     "label": "Platform",
+     "value": "Windows"
+    },
+    {
+     "label": "Engine",
+     "value": "Godot 4.7"
+    },
+    {
+     "label": "Version",
+     "value": "10"
+    }
+   ],
+   "links": {
+    "repo": "https://github.com/VibratingCode/carrion-shift"
+   },
+   "languages": {
+    "GDScript": 723791,
+    "GDShader": 23015,
+    "Python": 30821,
+    "Shell": 4109
+   },
+   "created": "2026-12-26T04:05:57Z",
+   "pushed": "2026-12-26T17:08:43Z",
+   "license": null,
+   "accent": [
+    "#e0685c",
+    "#f0a08a"
+   ],
+   "render": {
+    "type": 5,
+    "seed": 3.7,
+    "colA": "#0e0405",
+    "colB": "#4a0c10",
+    "colC": "#d8302a",
+    "colD": "#ff9a6a",
+    "atmo": "#ff5a48",
+    "atmoAmt": 0.45,
+    "light": [
+     -0.6,
+     0.4,
+     0.55
+    ],
+    "spin": 0.02,
+    "tilt": 0.2,
+    "ring": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "sky": {
+    "c1": "#9a4448",
+    "c2": "#6d3a52",
+    "c3": "#d99078",
+    "density": 0.5
+   },
+   "shot": {
+    "x": 0.78,
+    "y": 0.5,
+    "r": 0.32
+   },
+   "shotM": {
+    "x": 0.5,
+    "y": 0.3,
+    "r": 0.36
+   },
+   "hero": {
+    "x": 0.73,
+    "y": 0.45,
+    "r": 0.33
+   },
+   "heroM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.34
+   },
+   "orbit": {},
+   "platform": "Windows · Godot 4.7",
+   "shelf": "download",
+   "status": "Playable",
+   "controls": [
+    [
+     "Move, aim",
+     "WASD and mouse, or both sticks"
+    ],
+    [
+     "Fire, grenade",
+     "Left and right click, or RT and LT"
+    ],
+    [
+     "Dash",
+     "Space, or LB"
+    ],
+    [
+     "Ground slam",
+     "Shift, or A"
+    ],
+    [
+     "Change view",
+     "V, or click the left stick"
+    ]
+   ],
+   "run": [
+    "Download `CarrionShift-launcher.zip` from the Releases page on GitHub.",
+    "Unpack it and run `Carrion Shift.exe`.",
+    "Press play. The newest version is already inside."
+   ],
+   "run_note": "Windows may warn you about it, because the file isn't signed. Keyboard and mouse or a controller.",
+   "shots": [
+    {
+     "src": "assets/shots/carrion-shift/01.webp",
+     "thumb": "assets/shots/carrion-shift/01-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "Wave 6 at the last generator",
+     "alt": "Wave 6 at the last generator"
+    },
+    {
+     "src": "assets/shots/carrion-shift/02.webp",
+     "thumb": "assets/shots/carrion-shift/02-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The riot shotgun in first person",
+     "alt": "The riot shotgun in first person"
+    },
+    {
+     "src": "assets/shots/carrion-shift/03.webp",
+     "thumb": "assets/shots/carrion-shift/03-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The Matriarch, at the bottom of it all",
+     "alt": "The Matriarch, at the bottom of it all"
+    },
+    {
+     "src": "assets/shots/carrion-shift/04.webp",
+     "thumb": "assets/shots/carrion-shift/04-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "Dov on the crew screen",
+     "alt": "Dov on the crew screen"
+    },
+    {
+     "src": "assets/shots/carrion-shift/05.webp",
+     "thumb": "assets/shots/carrion-shift/05-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The title screen, with company",
+     "alt": "The title screen, with company"
+    },
+    {
+     "src": "assets/shots/carrion-shift/06.webp",
+     "thumb": "assets/shots/carrion-shift/06-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "A grenade launcher in Receiving",
+     "alt": "A grenade launcher in Receiving"
+    },
+    {
+     "src": "assets/shots/carrion-shift/07.webp",
+     "thumb": "assets/shots/carrion-shift/07-t.webp",
+     "w": 1280,
+     "h": 720,
+     "caption": "Ändlös, after closing time",
+     "alt": "Ändlös, after closing time"
+    },
+    {
+     "src": "assets/shots/carrion-shift/08.webp",
+     "thumb": "assets/shots/carrion-shift/08-t.webp",
+     "w": 1280,
+     "h": 720,
+     "caption": "The yellow rooms",
+     "alt": "The yellow rooms"
+    }
+   ],
+   "cover": "assets/shots/carrion-shift/cover.webp"
+  },
+  {
+   "slug": "last-orbit",
+   "repo": "last-orbit",
+   "name": "Last Orbit",
+   "kind": "Game",
+   "tagline": "The greys took the station. *You are still aboard.*",
+   "gist": "A first-person roguelike shooter about being the last person aboard a space station full of greys.",
+   "lede": "The greys took the station. You are the last one aboard with a gun.",
+   "overview": [
+    "Every run builds new floors of 18 to 22 rooms, each with three small jobs and crew to rescue.",
+    "Spend what you find on upgrade cards, five skill trees, perk machines and a Workshop for permanent upgrades.",
+    "Somebody on the title screen doesn't look very well."
+   ],
+   "figures": [
+    {
+     "value": "76",
+     "label": "weapons"
+    },
+    {
+     "value": "6",
+     "label": "ways to play"
+    },
+    {
+     "value": "5",
+     "label": "skill trees"
+    },
+    {
+     "value": "18–22",
+     "label": "rooms on a floor"
+    }
+   ],
+   "features": [
+    {
+     "title": "A new station every run",
+     "text": "Random floors, three jobs on each, and crew locked in pods waiting to be let out."
+    },
+    {
+     "title": "76 weapons",
+     "text": "Built on five hand-animated frames, including a flamethrower called the Salamander."
+    },
+    {
+     "title": "Six ways to play",
+     "text": "A story run, endless Outbreak rounds, a timed evacuation, a boss rush, a gun ladder and an endless descent."
+    },
+    {
+     "title": "Get stronger",
+     "text": "Upgrade cards, skill trees, perk machines and a Workshop that carries over between runs."
+    }
+   ],
+   "facts": [
+    {
+     "label": "Platform",
+     "value": "Windows"
+    },
+    {
+     "label": "Engine",
+     "value": "Godot 4.7"
+    },
+    {
+     "label": "Version",
+     "value": "1.0"
+    }
+   ],
+   "links": {
+    "repo": "https://github.com/VibratingCode/last-orbit"
+   },
+   "languages": {
+    "GDScript": 427558
+   },
+   "created": "2026-12-26T01:23:02Z",
+   "pushed": "2026-12-26T01:23:42Z",
+   "license": null,
+   "accent": [
+    "#8fe89a",
+    "#c4f5c0"
+   ],
+   "render": {
+    "type": 1,
+    "seed": 8.4,
+    "colA": "#0b2340",
+    "colB": "#2f6d8f",
+    "colC": "#8fd0a0",
+    "colD": "#ffffff",
+    "atmo": "#8ff0b0",
+    "atmoAmt": 0.6,
+    "light": [
+     -0.6,
+     0.4,
+     0.55
+    ],
+    "spin": 0.02,
+    "tilt": 0.2,
+    "ring": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "sky": {
+    "c1": "#5f9f7a",
+    "c2": "#4f7f9a",
+    "c3": "#c3e6b8",
+    "density": 0.6
+   },
+   "shot": {
+    "x": 0.84,
+    "y": 0.34,
+    "r": 0.4
+   },
+   "shotM": {
+    "x": 0.5,
+    "y": 0.3,
+    "r": 0.36
+   },
+   "hero": {
+    "x": 0.73,
+    "y": 0.45,
+    "r": 0.33
+   },
+   "heroM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.34
+   },
+   "orbit": {},
+   "platform": "Windows · Godot 4.7",
+   "shelf": "download",
+   "status": "Version 1.0",
+   "controls": [
+    [
+     "Move, run, jump",
+     "WASD, Shift and Space, or left stick and A"
+    ],
+    [
+     "Fire, aim",
+     "Left and right mouse, or RT and LT"
+    ],
+    [
+     "Dash",
+     "Q, or LB"
+    ],
+    [
+     "Reload, use",
+     "R and E, or X"
+    ],
+    [
+     "Melee",
+     "V, or RB"
+    ],
+    [
+     "Skills, ultimate",
+     "Tab and G, or View and D-pad down"
+    ]
+   ],
+   "run": [
+    "Download the zip from the Releases page on GitHub.",
+    "Unzip it and run `LastOrbit.exe`."
+   ],
+   "run_note": "Windows may warn you about it, because the file isn't signed.",
+   "shots": [
+    {
+     "src": "assets/shots/last-orbit/01.webp",
+     "thumb": "assets/shots/last-orbit/01-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The title screen",
+     "alt": "The title screen"
+    },
+    {
+     "src": "assets/shots/last-orbit/02.webp",
+     "thumb": "assets/shots/last-orbit/02-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "A crew member locked in a pod",
+     "alt": "A crew member locked in a pod"
+    },
+    {
+     "src": "assets/shots/last-orbit/03.webp",
+     "thumb": "assets/shots/last-orbit/03-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The Salamander flamethrower",
+     "alt": "The Salamander flamethrower"
+    }
+   ],
+   "cover": "assets/shots/last-orbit/cover.webp"
+  },
+  {
+   "slug": "night-cessna",
+   "repo": "night-cessna",
+   "name": "Night Cessna",
+   "kind": "Game",
+   "tagline": "One small plane, *and every light below it.*",
+   "gist": "A quiet night flight in a Cessna 182 over a scaled-down Melbourne, where the only light is the light that something is giving off.",
+   "lede": "A quiet night flight over the bay. Nothing glows unless something is lighting it: street lamps, windows, runway lights, the beacon on your tail and the moon on the water.",
+   "overview": [
+    "Take off from Moorabbin, follow the coast to the city, or cross the strait to King Island. The coastline is real, shrunk eight times so the trip fits in an evening.",
+    "The plane is modelled on a real 182, down to its climb, its stall and how it leans into a turn."
+   ],
+   "figures": [
+    {
+     "value": "146 kt",
+     "label": "top speed; the real one does 148"
+    },
+    {
+     "value": "55 kt",
+     "label": "stall, flaps up; the real one, 56"
+    },
+    {
+     "value": "2",
+     "label": "airfields"
+    },
+    {
+     "value": "1:8",
+     "label": "scale of the land"
+    }
+   ],
+   "features": [
+    {
+     "title": "Honest light",
+     "text": "Every glow comes from a source. Away from the city it gets properly dark."
+    },
+    {
+     "title": "Flies like the real one",
+     "text": "Power, flaps, rudder and stalls behave like a 182. Let go of the stick in a turn and the bank stays."
+    },
+    {
+     "title": "Water worth flying low for",
+     "text": "Moonlight and city lights break up on moving waves."
+    },
+    {
+     "title": "A place with people in it",
+     "text": "Traffic, ships, parked aircraft, wind turbines and approach lights."
+    },
+    {
+     "title": "Cockpit or chase view",
+     "text": "Red panel light and working gauges inside, or a camera that eases along behind."
+    }
+   ],
+   "facts": [
+    {
+     "label": "Platform",
+     "value": "Windows"
+    },
+    {
+     "label": "Engine",
+     "value": "Godot 4.7"
+    },
+    {
+     "label": "Status",
+     "value": "In development"
+    }
+   ],
+   "links": {},
+   "languages": {
+    "GDShader": 18174,
+    "GDScript": 85840,
+    "Python": 22291
+   },
+   "created": "2026-12-23T14:37:00Z",
+   "pushed": "2026-12-23T19:54:00Z",
+   "license": null,
+   "accent": [
+    "#e8b878",
+    "#9fb8d8"
+   ],
+   "render": {
+    "type": 1,
+    "seed": 2.6,
+    "colA": "#04070d",
+    "colB": "#0f1c2c",
+    "colC": "#c98f4a",
+    "colD": "#ffe2ae",
+    "atmo": "#7f9cc8",
+    "atmoAmt": 0.35,
+    "light": [
+     -0.6,
+     0.4,
+     0.55
+    ],
+    "spin": 0.02,
+    "tilt": 0.2,
+    "ring": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "sky": {
+    "c1": "#5a6f92",
+    "c2": "#8a6a4a",
+    "c3": "#d8bd90",
+    "density": 0.7
+   },
+   "shot": {
+    "x": 0.76,
+    "y": 0.46,
+    "r": 0.3
+   },
+   "shotM": {
+    "x": 0.5,
+    "y": 0.3,
+    "r": 0.36
+   },
+   "hero": {
+    "x": 0.73,
+    "y": 0.45,
+    "r": 0.33
+   },
+   "heroM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.34
+   },
+   "orbit": {},
+   "platform": "Windows · Godot 4.7",
+   "shelf": "download",
+   "status": "In development",
+   "controls": [
+    [
+     "Fly",
+     "WASD or arrows; S pulls up"
+    ],
+    [
+     "Power",
+     "Mouse wheel"
+    ],
+    [
+     "Flaps",
+     "F down, R up"
+    ],
+    [
+     "Rudder, brake",
+     "Q and E, Space"
+    ],
+    [
+     "View",
+     "C"
+    ],
+    [
+     "Landing light",
+     "L"
+    ]
+   ],
+   "shots": [
+    {
+     "src": "assets/shots/night-cessna/01.webp",
+     "thumb": "assets/shots/night-cessna/01-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "Low over the bay, toward the city",
+     "alt": "Low over the bay, toward the city"
+    },
+    {
+     "src": "assets/shots/night-cessna/02.webp",
+     "thumb": "assets/shots/night-cessna/02-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The city from 740 feet",
+     "alt": "The city from 740 feet"
+    },
+    {
+     "src": "assets/shots/night-cessna/03.webp",
+     "thumb": "assets/shots/night-cessna/03-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The cockpit, under its red panel light",
+     "alt": "The cockpit, under its red panel light"
+    },
+    {
+     "src": "assets/shots/night-cessna/04.webp",
+     "thumb": "assets/shots/night-cessna/04-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "Lined up at Moorabbin",
+     "alt": "Lined up at Moorabbin"
+    },
+    {
+     "src": "assets/shots/night-cessna/05.webp",
+     "thumb": "assets/shots/night-cessna/05-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "Sixteen feet above the water",
+     "alt": "Sixteen feet above the water"
+    },
+    {
+     "src": "assets/shots/night-cessna/06.webp",
+     "thumb": "assets/shots/night-cessna/06-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The bay shore in moonlight",
+     "alt": "The bay shore in moonlight"
+    },
+    {
+     "src": "assets/shots/night-cessna/07.webp",
+     "thumb": "assets/shots/night-cessna/07-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "Over the suburbs",
+     "alt": "Over the suburbs"
+    }
+   ],
+   "cover": "assets/shots/night-cessna/cover.webp"
+  },
   {
    "slug": "gunshipgame",
    "repo": "Gunshipgame",

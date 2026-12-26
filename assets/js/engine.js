@@ -5,7 +5,7 @@
 // The engine knows nothing about pages. A "director" function hands it a
 // scene description every frame; the engine only draws it.
 // ════════════════════════════════════════════════════════════════════
-import { QUAD_VS, NEBULA_FS, SKY_FS, WORLD_FS, LIMB_FS, ORBIT_VS, ORBIT_FS } from './shaders.js?v=b337eca554';
+import { QUAD_VS, NEBULA_FS, SKY_FS, WORLD_FS, LIMB_FS, ORBIT_VS, ORBIT_FS } from './shaders.js?v=cdcfeed7bb';
 
 const ORBIT_SEGMENTS = 160;
 const NEBULA_DIVISOR = 3;          // nebula is rendered at 1/3 resolution

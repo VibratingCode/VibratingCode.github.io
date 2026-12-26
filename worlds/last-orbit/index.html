@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Last Orbit — VibratingCode</title>
+<meta name="description" content="A first-person roguelike shooter about being the last person aboard a space station full of greys.">
+<meta name="theme-color" content="#05060a">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://vibratingcode.github.io/worlds/last-orbit/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VibratingCode">
+<meta property="og:title" content="Last Orbit — VibratingCode">
+<meta property="og:description" content="A first-person roguelike shooter about being the last person aboard a space station full of greys.">
+<meta property="og:url" content="https://vibratingcode.github.io/worlds/last-orbit/">
+<meta property="og:image" content="https://vibratingcode.github.io/assets/shots/last-orbit/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=cormorant-garamond:300,300i,400,400i,500|hanken-grotesk:300,400,500|dm-mono:300,400&display=swap">
+<link rel="stylesheet" href="../../assets/css/atlas.css?v=cdcfeed7bb">
+<script>(function(d){var c=d.className.replace('no-js','js');try{var m=localStorage.getItem('atlas-motion');if(m?m==='off':matchMedia('(prefers-reduced-motion: reduce)').matches)c+=' still'}catch(e){}d.className=c})(document.documentElement)</script>
+<script type="module" src="../../assets/js/app.js?v=cdcfeed7bb"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Last Orbit", "description": "A first-person roguelike shooter about being the last person aboard a space station full of greys.", "author": {"@type": "Person", "name": "VibratingCode", "url": "https://github.com/VibratingCode"}, "dateCreated": "2026-12-26T01:23:02Z", "dateModified": "2026-12-26T01:23:42Z", "url": "https://github.com/VibratingCode/last-orbit"}</script>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+<div id="app" data-page="world" data-root="../../" data-world="last-orbit" data-next="night-cessna">
+<header class="mast">
+  <a class="mast__mark" href="../../" aria-label="VibratingCode, home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><circle cx="12" cy="12" r="3.1" fill="currentColor" stroke="none"/><ellipse class="orbit" cx="12" cy="12" rx="10.5" ry="4.2" transform="rotate(-24 12 12)" opacity=".75"/></svg><span>VibratingCode</span></a>
+  <nav class="mast__nav" aria-label="Site">
+    <a href="../../#play">Play</a>
+    <a href="../../#index">Index</a>
+    <a href="https://github.com/VibratingCode" target="_blank" rel="noopener">GitHub<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+  </nav>
+</header>
+<main id="main" tabindex="-1" style="--w-a:#8fe89a;--w-b:#c4f5c0">
+  <header class="store-head">
+    <div class="store-head__text">
+      <a class="link store-head__back" href="../../#download" data-reveal><span aria-hidden="true">←</span> All projects</a>
+      <p class="label" data-reveal style="--i:1">Game <i>·</i> Windows · Godot 4.7 <i>·</i> Version 1.0</p>
+      <h1 class="display" data-reveal style="--i:2">Last Orbit</h1>
+      <p class="tagline" data-reveal style="--i:3">The greys took the station. <em>You are still aboard.</em></p>
+    </div>
+    <span class="store-head__planet" data-planet="last-orbit" aria-hidden="true"></span>
+  </header>
+
+  <div class="store">
+    <div class="store__main" data-reveal style="--i:4">
+    <div class="stage" data-stage>
+      <div class="stage__screen" data-screen>
+        <img class="stage__img" data-main src="../../assets/shots/last-orbit/01.webp" alt="The title screen" decoding="async">
+        
+      </div>
+      <div class="stage__bar">
+        <p class="stage__cap" data-cap>The title screen</p>
+        <span class="stage__tools">
+          <button class="stage__tool" type="button" data-full hidden>Full screen</button>
+          <button class="stage__tool" type="button" data-stop hidden>Close</button>
+          <span class="stage__count" data-count aria-hidden="true">1 / 3</span>
+        </span>
+      </div>
+      <div class="stage__thumbs" role="group" aria-label="Screenshots of Last Orbit">
+        <button class="thumb is-on" type="button" data-shot="0" data-src="../../assets/shots/last-orbit/01.webp" data-cap="The title screen" aria-pressed="true" aria-label="Screenshot 1 of 3: The title screen"><img src="../../assets/shots/last-orbit/01-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="1" data-src="../../assets/shots/last-orbit/02.webp" data-cap="A crew member locked in a pod" aria-pressed="false" aria-label="Screenshot 2 of 3: A crew member locked in a pod"><img src="../../assets/shots/last-orbit/02-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="2" data-src="../../assets/shots/last-orbit/03.webp" data-cap="The Salamander flamethrower" aria-pressed="false" aria-label="Screenshot 3 of 3: The Salamander flamethrower"><img src="../../assets/shots/last-orbit/03-t.webp" alt="" loading="lazy" decoding="async"></button>
+      </div>
+    </div>
+    </div>
+    <aside class="buybox" data-reveal style="--i:5" aria-label="About Last Orbit">
+      <p class="buybox__gist">A first-person roguelike shooter about being the last person aboard a space station full of greys.</p>
+      <p class="buybox__acts"><a class="btn btn--light" href="https://github.com/VibratingCode/last-orbit" target="_blank" rel="noopener">Get it on GitHub <span class="arrow arrow--out" aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+      <dl class="facts facts--tight">
+        <div><dt>Platform</dt><dd>Windows</dd></div>
+        <div><dt>Engine</dt><dd>Godot 4.7</dd></div>
+        <div><dt>Version</dt><dd>1.0</dd></div>
+        <div><dt>Started</dt><dd><time datetime="2026-12-26T01:23:02Z">26 Dec 2026</time></dd></div>
+        <div><dt>Last update</dt><dd><time datetime="2026-12-26T01:23:42Z" data-live="pushed" data-repo="last-orbit" data-format="long">26 Dec 2026</time></dd></div>
+        <div><dt>Licence</dt><dd>Not stated</dd></div>
+      </dl>
+      <div class="buybox__made">
+        <div class="bar" role="img" aria-label="Languages: GDScript 100%"><span style="flex:100.00"></span></div>
+        <ul class="legend" aria-hidden="true"><li>GDScript<b>100%</b></li></ul>
+      </div>
+    </aside>
+  </div>
+
+  <section class="passage" aria-labelledby="p-about">
+    <h2 class="label" id="p-about" data-reveal>About</h2>
+    <div class="passage__main">
+      <p class="lede" data-reveal>The greys took the station. You are the last one aboard with a gun.</p>
+      <div class="prose" data-reveal style="--i:1">
+        <p>Every run builds new floors of 18 to 22 rooms, each with three small jobs and crew to rescue.</p>
+        <p>Spend what you find on upgrade cards, five skill trees, perk machines and a Workshop for permanent upgrades.</p>
+        <p>Somebody on the title screen doesn&#x27;t look very well.</p>
+      </div>
+    </div>
+  </section>
+  <section class="passage passage--wide" aria-labelledby="p-numbers">
+    <h2 class="label" id="p-numbers" data-reveal>In numbers</h2>
+    <div class="passage__main">
+      <ul class="figures">
+        <li class="figure" data-reveal style="--i:0"><span class="figure__n">76</span><span class="label">weapons</span></li>
+        <li class="figure" data-reveal style="--i:1"><span class="figure__n">6</span><span class="label">ways to play</span></li>
+        <li class="figure" data-reveal style="--i:2"><span class="figure__n">5</span><span class="label">skill trees</span></li>
+        <li class="figure" data-reveal style="--i:3"><span class="figure__n">18–22</span><span class="label">rooms on a floor</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="passage" aria-labelledby="p-features">
+    <h2 class="label" id="p-features" data-reveal>Features</h2>
+    <div class="passage__main">
+      <ol class="features">
+        <li data-reveal><h3>A new station every run</h3><p>Random floors, three jobs on each, and crew locked in pods waiting to be let out.</p></li>
+        <li data-reveal><h3>76 weapons</h3><p>Built on five hand-animated frames, including a flamethrower called the Salamander.</p></li>
+        <li data-reveal><h3>Six ways to play</h3><p>A story run, endless Outbreak rounds, a timed evacuation, a boss rush, a gun ladder and an endless descent.</p></li>
+        <li data-reveal><h3>Get stronger</h3><p>Upgrade cards, skill trees, perk machines and a Workshop that carries over between runs.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="passage" aria-labelledby="p-controls">
+    <h2 class="label" id="p-controls" data-reveal>Controls</h2>
+    <div class="passage__main">
+      <table class="keys" data-reveal>
+        <tbody>
+          <tr><th scope="row">Move, run, jump</th><td>WASD, Shift and Space, or left stick and A</td></tr>
+          <tr><th scope="row">Fire, aim</th><td>Left and right mouse, or RT and LT</td></tr>
+          <tr><th scope="row">Dash</th><td>Q, or LB</td></tr>
+          <tr><th scope="row">Reload, use</th><td>R and E, or X</td></tr>
+          <tr><th scope="row">Melee</th><td>V, or RB</td></tr>
+          <tr><th scope="row">Skills, ultimate</th><td>Tab and G, or View and D-pad down</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section class="passage" aria-labelledby="p-run">
+    <h2 class="label" id="p-run" data-reveal>How to run it</h2>
+    <div class="passage__main">
+      <ol class="steps" data-reveal>
+        <li>Download the zip from the Releases page on GitHub.</li>
+        <li>Unzip it and run <code>LastOrbit.exe</code>.</li>
+      </ol>
+      <p class="steps__note" data-reveal style="--i:1">Windows may warn you about it, because the file isn&#x27;t signed.</p>
+    </div>
+  </section>
+
+  <section class="shelf shelf--more" aria-labelledby="more-title">
+    <div class="shelf__head"><h2 class="shelf__title" id="more-title" data-reveal>More to see</h2></div>
+    <ul class="cards">
+      <li class="card" data-reveal style="--i:0;--w-a:#e0685c">
+        <a href="../../worlds/carrion-shift/" data-card="carrion-shift">
+          <span class="card__cover"><img src="../../assets/shots/carrion-shift/cover.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">Carrion Shift</span>
+              <span class="card__tag">Clock in. Clean up. <em>Mind the blood.</em></span>
+              <span class="label">Game <i>·</i> Windows · Godot 4.7</span>
+            </span>
+            <span class="card__emblem" data-emblem="carrion-shift" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+      <li class="card" data-reveal style="--i:1;--w-a:#d9dbe0">
+        <a href="../../worlds/gunshipgame/" data-card="gunshipgame">
+          <span class="card__cover"><img src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_jdam.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">Gunship: Overwatch</span>
+              <span class="card__tag">Hold the last refuge from above.</span>
+              <span class="label">Game <i>·</i> Windows · Godot 4.7</span>
+            </span>
+            <span class="card__emblem" data-emblem="gunshipgame" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+      <li class="card" data-reveal style="--i:2;--w-a:#7fd6a6">
+        <a href="../../worlds/xenohold/" data-card="xenohold">
+          <span class="card__cover"><span class="blank" style="--o-a:#07110d;--o-b:#1f4a3a;--o-c:#7fd6a6"><span class="blank__orb"></span><span class="blank__note">No screenshots yet</span></span></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">Xenohold</span>
+              <span class="card__tag">Hold the line, buy the doors, survive the hive.</span>
+              <span class="label">Game <i>·</i> Windows · Three.js</span>
+            </span>
+            <span class="card__emblem" data-emblem="xenohold" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <nav class="onward" aria-label="Next project">
+    <a href="../night-cessna/">
+      <span class="label" data-reveal>Next <i>·</i> Game <i>·</i> Windows · Godot 4.7</span>
+      <span class="display" data-reveal style="--i:1">Night Cessna</span>
+      <span class="tagline" data-reveal style="--i:2">One small plane, <em>and every light below it.</em></span>
+      <span class="link onward__go" data-reveal style="--i:3">Continue <span class="arrow" aria-hidden="true">→</span></span>
+    </a>
+  </nav>
+</main>
+<footer class="colophon">
+  <p>The screenshots are the real thing. The sky and the planets behind them are drawn live in your browser.</p>
+  <div class="colophon__set">
+    <a href="https://github.com/VibratingCode" target="_blank" rel="noopener">github.com/VibratingCode<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+    <span>Set in Cormorant Garamond, Hanken Grotesk and DM Mono.</span>
+  </div>
+  <button class="motion" type="button" aria-pressed="false" data-motion>Motion</button>
+</footer>
+</div>
+<div class="sr-only" id="announcer" aria-live="polite" aria-atomic="true"></div>
+<noscript><style>[data-reveal]{opacity:1!important;transform:none!important;filter:none!important}</style></noscript>
+</body>
+</html>

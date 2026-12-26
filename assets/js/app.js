@@ -5,9 +5,9 @@
 // swaps the document's content, and lets the camera glide from wherever
 // a world was to wherever it needs to be next.
 // ════════════════════════════════════════════════════════════════════
-import { createEngine, hex } from './engine.js?v=9932369dd9';
-import { lookFor } from './looks.js?v=9932369dd9';
-import { SITE, HOME, ORDER, WORLDS } from './worlds.data.js?v=9932369dd9';
+import { createEngine, hex } from './engine.js?v=f26ad0d1a3';
+import { lookFor } from './looks.js?v=f26ad0d1a3';
+import { SITE, HOME, ORDER, WORLDS } from './worlds.data.js?v=f26ad0d1a3';
 
 const root = document.documentElement;
 const app = document.getElementById('app');
@@ -60,6 +60,7 @@ if (qs.has('t')) root.classList.add('instant');               // for taking pict
 const engine = canvas ? createEngine(canvas) : null;
 root.classList.toggle('no-gl', !engine);
 if (engine) {
+  engine.onfail = () => root.classList.add('no-gl');
   engine.setStill(still);
   if (qs.has('t')) { engine.time = parseFloat(qs.get('t')) || 0; engine.instant = true; engine.setStill(true); }
 }
@@ -580,6 +581,10 @@ function mount({ first = false } = {}) {
   syncMotion();
   if (resizeWatch) resizeWatch.disconnect();
   if ('ResizeObserver' in window) { resizeWatch = new ResizeObserver(() => { if (page) page.measure(); poke(); }); resizeWatch.observe(app); }
+  if (engine) {                                     // what will scroll into view here, readied while the visitor reads
+    const near = kind === 'world' ? [app.dataset.next, ...[...app.querySelectorAll('[data-planet]')].map((e) => e.dataset.planet)] : kind === 'lost' ? [] : ORDER;
+    engine.prime([...new Set(near)].filter((id) => WORLDS[id]).map((id) => WORLDS[id].cfg));
+  }
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (page) page.measure(); });
   live().then(applyLive);
   poke();

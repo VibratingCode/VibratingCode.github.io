@@ -148,8 +148,7 @@ em { font-style: italic; }
   display: inline-flex; align-items: center; gap: .85em;
   padding: 1.02rem 1.55rem 1rem;
   border: 1px solid var(--hair-2); border-radius: 999px;
-  background: rgb(5 6 10 / .35);
-  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  background: rgb(5 6 10 / .55);
   font: 400 .6875rem/1 var(--mono); letter-spacing: .22em; text-transform: uppercase;
   color: var(--text); text-decoration: none;
   transition: border-color .5s var(--ease), background-color .5s var(--ease), color .5s var(--ease), box-shadow .8s var(--ease);
@@ -470,8 +469,8 @@ em { font-style: italic; }
 
 /* ───────────────────────────── reveals ───────────────────────────── */
 .js [data-reveal] {
-  opacity: 0; transform: translate3d(0, 1.15rem, 0); filter: blur(7px);
-  transition: opacity 1.5s var(--ease), transform 1.7s var(--ease), filter 1.5s var(--ease);
+  opacity: 0; transform: translate3d(0, 1.15rem, 0);
+  transition: opacity 1.5s var(--ease), transform 1.7s var(--ease);
   transition-delay: calc(var(--i, 0) * 120ms + var(--wait, 0ms));
 }
 .js [data-reveal].is-in { opacity: 1; transform: none; filter: none; }
@@ -564,7 +563,7 @@ html:not(.no-gl) .card__cover:has(.blank) { background: none; }
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(17rem, 23rem); gap: clamp(1.6rem, 3.2vw, 3.2rem);
   align-items: start; padding: 0 var(--gutter) clamp(3rem, 8vh, 6rem);
 }
-.buybox { padding: clamp(1.3rem, 2.2vw, 1.9rem); background: rgb(5 6 10 / .5); backdrop-filter: blur(14px) saturate(120%); -webkit-backdrop-filter: blur(14px) saturate(120%); }
+.buybox { padding: clamp(1.3rem, 2.2vw, 1.9rem); background: rgb(5 6 10 / .74); }
 .buybox__gist { color: var(--text); text-wrap: pretty; }
 .buybox__acts { display: grid; gap: .6rem; margin: 1.5rem 0 1.7rem; }
 .buybox__acts .btn { justify-content: center; text-align: center; width: 100%; gap: .8em; cursor: pointer; font-family: var(--mono); }
@@ -630,13 +629,14 @@ html:not(.no-gl) .card__cover:has(.blank) { background: none; }
 /* the picture throws its own light on the room */
 .stage { position: relative; isolation: isolate; }
 .stage__glow {
-  position: absolute; z-index: -1; left: -7%; right: -7%; top: -9%; aspect-ratio: 16 / 11; pointer-events: none;
-  background-size: cover; background-position: center; filter: blur(64px) saturate(1.9); opacity: .55;
-  transition: opacity .9s var(--ease); mix-blend-mode: screen;
+  /* drawn at an eighth of the size, so the blur costs next to nothing */
+  position: absolute; z-index: -1; left: -7%; top: -9%; width: 14.25%; aspect-ratio: 16 / 11; transform: scale(8); transform-origin: 0 0; will-change: transform; pointer-events: none;
+  background-size: cover; background-position: center; filter: blur(8px) saturate(1.9); opacity: .5;
+  transition: opacity .9s var(--ease);
 }
 .is-playing .stage__glow { opacity: 0; }
 .stage__img { transition: opacity .7s var(--ease), transform 1.4s var(--ease), filter .7s var(--ease); }
-.stage__img.is-swapping { opacity: 0; transform: scale(1.035); filter: brightness(1.7) blur(6px); }
+.stage__img.is-swapping { opacity: 0; transform: scale(1.035); filter: brightness(1.7); }
 /* cards lean toward the pointer and catch the light */
 .cards { perspective: 1400px; }
 .card__cover { transform-style: preserve-3d; }

@@ -1,7 +1,7 @@
 // ════════════════════════════════════════════════════════════════════
 // looks.js — how each world is filmed.
 //
-// kind    which surface to build (see BAKE_FS in shaders.js)
+// kind    which surface to build (tools/bake.js; run tools/bake.py after changing it)
 // air     thickness of the atmosphere     haze  how strong it is
 // cloud   cloud cover 0–1                 glow  strength of its own light
 // points  [mode, how many] small lights around it (see POINTS_VS)

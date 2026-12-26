@@ -79,8 +79,8 @@
    "gist": "A gory isometric horde shooter in the spirit of the old Alien Shooter games: high-poly monsters, a lot of them, and blood that stays on the floor.",
    "lede": "Sublevel nine stopped answering. You have one pistol, a bad contract, and several thousand things between you and the lift.",
    "overview": [
-    "Fight down through five sectors to the thing that lays the eggs, or hold a generator with five survivors who build, heal, trade and shoot beside you.",
-    "Two stranger places wait off the main road: Ändlös, a furniture store that never ends, and the yellow rooms, where one thing hunts by ear and another only moves when you look away.",
+    "You start outside in the rain. Fight through three yards to the front door, go down floor by floor to the thing that lays the eggs, then climb back out while the building grows up behind you. The last stretch is on the back of a pickup or in the door of a helicopter, with everything that is left chasing you.",
+    "Or hold a generator with five survivors who build, heal, trade and shoot beside you. Two stranger places wait off the main road: Ändlös, a furniture store that never ends, and the yellow rooms, where one thing hunts by ear and another only moves when you look away.",
     "Very gory. Gore can be turned down, and the blood can be any colour you like."
    ],
    "figures": [
@@ -89,12 +89,12 @@
      "label": "guns, each its own model"
     },
     {
-     "value": "13",
+     "value": "12",
      "label": "kinds of monster"
     },
     {
-     "value": "5",
-     "label": "ways to play"
+     "value": "7",
+     "label": "bosses, each its own fight"
     },
     {
      "value": "5",
@@ -104,11 +104,15 @@
    "features": [
     {
      "title": "Monsters with tactics",
-     "text": "They cut you off, spread out around you, and take the way you are not watching."
+     "text": "They cut you off, spread out around you, and take the way you are not watching. Shoot the legs off and they crawl. Shoot the head off and some keep walking."
     },
     {
      "title": "Guns that feel different",
      "text": "From a service pistol to laser, plasma, ion and magma. The Orb Rifle needs no ammunition: every shot takes 10 of your health."
+    },
+    {
+     "title": "Fire that behaves like fire",
+     "text": "The flamethrower sprays burning fuel in a long arc. It spreads over the floor, splashes along walls and rolls across ceilings."
     },
     {
      "title": "A crew worth saving",
@@ -116,11 +120,7 @@
     },
     {
      "title": "Three ways to see it",
-     "text": "From above, over the shoulder or in first person."
-    },
-    {
-     "title": "Loadouts to earn",
-     "text": "Sidearms, guns, artifacts, armour and turrets, each unlocked by a feat of its own."
+     "text": "From above, over the shoulder or in first person. Up close, guns point where you look, up and down too."
     },
     {
      "title": "A launcher that keeps up",
@@ -138,20 +138,20 @@
     },
     {
      "label": "Version",
-     "value": "10"
+     "value": "14"
     }
    ],
    "links": {
     "repo": "https://github.com/VibratingCode/carrion-shift"
    },
    "languages": {
-    "GDScript": 723791,
-    "GDShader": 23015,
-    "Python": 30821,
-    "Shell": 4109
+    "GDScript": 848614,
+    "Python": 40011,
+    "GDShader": 27470,
+    "Shell": 5797
    },
    "created": "2026-12-26T04:05:57Z",
-   "pushed": "2026-12-26T17:08:43Z",
+   "pushed": "2026-12-26T23:44:44Z",
    "license": null,
    "accent": [
     "#e0685c",
@@ -248,6 +248,30 @@
      "alt": "Wave 6 at the last generator"
     },
     {
+     "src": "assets/shots/carrion-shift/09.webp",
+     "thumb": "assets/shots/carrion-shift/09-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "Out the back of a pickup, with everything that is left behind you",
+     "alt": "Out the back of a pickup, with everything that is left behind you"
+    },
+    {
+     "src": "assets/shots/carrion-shift/10.webp",
+     "thumb": "assets/shots/carrion-shift/10-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The flamethrower, and most of the floor",
+     "alt": "The flamethrower, and most of the floor"
+    },
+    {
+     "src": "assets/shots/carrion-shift/11.webp",
+     "thumb": "assets/shots/carrion-shift/11-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The front gate, where every shift starts",
+     "alt": "The front gate, where every shift starts"
+    },
+    {
      "src": "assets/shots/carrion-shift/02.webp",
      "thumb": "assets/shots/carrion-shift/02-t.webp",
      "w": 1600,
@@ -256,12 +280,28 @@
      "alt": "The riot shotgun in first person"
     },
     {
+     "src": "assets/shots/carrion-shift/12.webp",
+     "thumb": "assets/shots/carrion-shift/12-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "Meltdown, about to vent",
+     "alt": "Meltdown, about to vent"
+    },
+    {
      "src": "assets/shots/carrion-shift/03.webp",
      "thumb": "assets/shots/carrion-shift/03-t.webp",
      "w": 1600,
      "h": 900,
      "caption": "The Matriarch, at the bottom of it all",
      "alt": "The Matriarch, at the bottom of it all"
+    },
+    {
+     "src": "assets/shots/carrion-shift/13.webp",
+     "thumb": "assets/shots/carrion-shift/13-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The door gun on the way out",
+     "alt": "The door gun on the way out"
     },
     {
      "src": "assets/shots/carrion-shift/04.webp",
@@ -278,14 +318,6 @@
      "h": 900,
      "caption": "The title screen, with company",
      "alt": "The title screen, with company"
-    },
-    {
-     "src": "assets/shots/carrion-shift/06.webp",
-     "thumb": "assets/shots/carrion-shift/06-t.webp",
-     "w": 1600,
-     "h": 900,
-     "caption": "A grenade launcher in Receiving",
-     "alt": "A grenade launcher in Receiving"
     },
     {
      "src": "assets/shots/carrion-shift/07.webp",

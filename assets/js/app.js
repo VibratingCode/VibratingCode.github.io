@@ -5,8 +5,9 @@
 // swaps the document's content, and lets the camera glide from wherever
 // a world was to wherever it needs to be next.
 // ════════════════════════════════════════════════════════════════════
-import { createEngine, hex } from './engine.js?v=cdcfeed7bb';
-import { SITE, HOME, ORDER, WORLDS } from './worlds.data.js?v=cdcfeed7bb';
+import { createEngine, hex } from './engine.js?v=9932369dd9';
+import { lookFor } from './looks.js?v=9932369dd9';
+import { SITE, HOME, ORDER, WORLDS } from './worlds.data.js?v=9932369dd9';
 
 const root = document.documentElement;
 const app = document.getElementById('app');
@@ -28,7 +29,7 @@ const VOID = hex('#05060a');
 const prepRender = (r, id) => ({
   ...r, id,
   colA: hex(r.colA), colB: hex(r.colB), colC: hex(r.colC), colD: hex(r.colD), atmo: hex(r.atmo),
-  light: norm3(r.light), ring: r.ring || [0, 0, 0, 0],
+  look: lookFor(id, r), light: norm3(lookFor(id, r).light),
 });
 const prepSky = (s) => ({ void: s.void ? hex(s.void) : VOID, c1: hex(s.c1), c2: hex(s.c2), c3: hex(s.c3), density: s.density });
 const mixSky = (a, b, t) => ({ void: mix3(a.void, b.void, t), c1: mix3(a.c1, b.c1, t), c2: mix3(a.c2, b.c2, t), c3: mix3(a.c3, b.c3, t), density: lerp(a.density, b.density, t) });
@@ -41,7 +42,8 @@ for (const id of ORDER) {
 const home = {
   sky: prepSky(HOME.sky),
   star: prepRender(HOME.star, '~star'),
-  limb: { cool: hex(HOME.limb.cool), warm: hex(HOME.limb.warm) },
+  dawn: prepRender({ ...(WORLDS['night-cessna'] || WORLDS[ORDER[0]]).render, atmo: HOME.limb.cool }, '~dawn'),
+  hole: prepRender({ ...HOME.star }, '~hole'),
 };
 
 // ───────────────────────── settings ─────────────────────────
@@ -59,7 +61,7 @@ const engine = canvas ? createEngine(canvas) : null;
 root.classList.toggle('no-gl', !engine);
 if (engine) {
   engine.setStill(still);
-  if (qs.has('t')) { engine.time = parseFloat(qs.get('t')) || 0; engine.setStill(true); }
+  if (qs.has('t')) { engine.time = parseFloat(qs.get('t')) || 0; engine.instant = true; engine.setStill(true); }
 }
 const poke = () => { if (engine) engine.poke(); };
 
@@ -100,11 +102,13 @@ function tweenBody(a, b, k) {
 }
 
 function blend(a, b, k) {
-  const out = { sky: b.sky, limb: null, orbits: [], bodies: [] };
-  if (a.limb && b.limb) {
-    out.limb = { ...b.limb, cx: lerp(a.limb.cx, b.limb.cx, k), cy: lerp(a.limb.cy, b.limb.cy, k), r: lerp(a.limb.r, b.limb.r, k), progress: lerp(a.limb.progress, b.limb.progress, k), alpha: lerp(a.limb.alpha, b.limb.alpha, k) };
-  } else if (a.limb) out.limb = { ...a.limb, alpha: a.limb.alpha * (1 - smooth(0, 0.6, k)) };
-  else if (b.limb) out.limb = { ...b.limb, alpha: b.limb.alpha * smooth(0.35, 1, k) };
+  const out = { sky: b.sky, orbits: [], bodies: [], dust: lerp(a.dust || 0, b.dust || 0, k) };
+  if (a.sun && k < 0.5) out.sun = { ...a.sun, amt: a.sun.amt * (1 - smooth(0, 0.45, k)) };
+  else if (b.sun) out.sun = { ...b.sun, amt: b.sun.amt * smooth(0.6, 1, k) };
+  // through hyperspace, toward wherever we are going
+  out.warp = Math.pow(Math.sin(Math.PI * clamp(k, 0, 1)), 1.4);
+  const to = (b.bodies || [])[0];
+  out.vanish = to && to.r > 60 ? [clamp(to.x, 0, window.innerWidth), clamp(to.y, 0, window.innerHeight)] : null;
 
   for (const o of a.orbits || []) out.orbits.push({ ...o, alpha: o.alpha * (1 - smooth(0, 0.5, k)) });
   for (const o of b.orbits || []) out.orbits.push({ ...o, alpha: o.alpha * smooth(0.5, 1, k) });
@@ -127,6 +131,7 @@ function direct(ctx) {
   if (Math.abs(pointer.tx - pointer.x) + Math.abs(pointer.ty - pointer.y) > 0.002) poke();
 
   const scene = page ? page.director(ctx) : { sky: { ...home.sky, viewY: skyY() }, bodies: [] };
+  if (scene.dust == null) scene.dust = 0.55;
   scene.sky.viewX = still ? 0 : pointer.x * 0.03;
   if (flight) {
     const t = (ctx.now - flight.t0) / flight.dur;
@@ -136,24 +141,30 @@ function direct(ctx) {
   return scene;
 }
 
-const withLight = (cfg, amt = 1) => (still ? cfg.light : norm3([cfg.light[0] + pointer.x * 0.22 * amt, cfg.light[1] - pointer.y * 0.16 * amt, cfg.light[2]]));
+const withLight = (cfg, amt = 1) => (still ? cfg.light : norm3([cfg.light[0] + pointer.x * 0.24 * amt, cfg.light[1] - pointer.y * 0.18 * amt, cfg.light[2]]));
 const isPortrait = (vw, vh) => vw < 760 || vw < vh * 0.82;
 
 // ───────────────────────── planets pinned to the page ─────────────────────────
 // A small emblem beside every card, and a large one wherever a page asks for it.
 const pagePos = (el) => { let x = 0, y = 0, e = el; while (e) { x += e.offsetLeft; y += e.offsetTop; e = e.offsetParent; } return { x, y, w: el.offsetWidth, h: el.offsetHeight }; };
+const k_ = (s, all) => all.indexOf(s);
 function planetSlots() {
   const slots = [...app.querySelectorAll('[data-emblem],[data-planet]')]
-    .map((el) => ({ el, id: el.dataset.emblem || el.dataset.planet, big: !!el.dataset.planet, x: 0, y: 0, size: 0 }))
-    .filter((s) => WORLDS[s.id]);
+    .map((el) => ({ el, id: el.dataset.emblem || el.dataset.planet, big: !!el.dataset.planet, x: 0, y: 0, w: 0, h: 0, size: 0 }))
+    .filter((s) => WORLDS[s.id] && !s.el.closest('.store-head'));     // the heading's planet is the page's opening shot
   return {
-    measure() { for (const s of slots) { const r = pagePos(s.el); s.x = r.x + r.w / 2; s.y = r.y + r.h / 2; s.size = Math.min(r.w, r.h); } },
+    measure() { for (const s of slots) { const r = pagePos(s.el); s.x = r.x + r.w / 2; s.y = r.y + r.h / 2; s.w = r.w; s.h = r.h; s.size = Math.min(r.w, r.h); } },
     bodies(sy, vh, taken) {
       const out = [];
       slots.forEach((s, k) => {
         const y = s.y - sy;
         if (s.size < 2 || y < -s.size || y > vh + s.size) return;
         const w = WORLDS[s.id];
+        if (s.el.dataset.view === 'close') {               // no screenshots: a window on to the world itself, flown past up close
+          const k = w.cfg.look, R = s.w * (k.ring[3] ? 0.42 : k.kind === 8 ? 0.4 : 0.86), key = `${s.id}~w${k_(s, slots)}`;
+          out.push({ key, cfg: w.cfg, x: s.x + s.w * 0.16 - pointer.x * 8, y: y + (k.ring[3] ? 0 : R * 0.62), r: R, alpha: s.big ? 1 : smooth(vh * 1.04, vh * 0.88, y), turn: 2.4, clip: [s.x - s.w / 2, y - s.h / 2, s.w, s.h], light: withLight(w.cfg, 0.7) });
+          return;
+        }
         const r = (s.size / 2 / Math.max(1, w.cfg.extent || 1)) * (s.big ? 0.92 : 1);
         const key = taken.has(s.id) ? `${s.id}~${k}` : s.id;
         taken.add(s.id);
@@ -234,8 +245,17 @@ function mountAtlas({ first }) {
     const R = clamp(1.3 * vw, 0.62 * vh, 2.3 * vh);
     const apex = vh * (portrait ? 0.8 : 0.755);
     const sink = still ? -sy : sy * 0.5;
-    const limbAlpha = 1 - smooth(0.6, 1.2, sy / vh);
-    const limb = limbAlpha > 0.004 ? { progress, cx: vw / 2, cy: apex + R + sink, r: R, sunX: 0, alpha: limbAlpha, cool: home.limb.cool, warm: home.limb.warm } : null;
+    const dawn = 1 - smooth(0.75, 1.3, sy / vh);
+    let sun = null;
+    if (dawn > 0.004) {
+      // the sun climbs from behind the world; scrolling lets it climb a little further
+      const pr = smooth(0, 1, progress), climb = still ? 0 : clamp(sy / vh, 0, 1);
+      const lift = lerp(-0.16, 0.17, pr) + climb * 0.35, cx = vw / 2, cy = apex + R + sink;
+      const sx = cx + vw * (portrait ? 0.16 : 0.2) + pointer.x * vw * 0.02;
+      const dx = (sx - cx) / R, top = Math.sqrt(Math.max(0, 1 - dx * dx));
+      bodies.push({ key: '~dawn', cfg: home.dawn, x: cx, y: cy, r: R, alpha: dawn, light: norm3([dx * 1.1 + 0.05, lift + 0.02, -0.92 + climb * 0.7]) });
+      sun = { x: sx, y: cy - top * R + lerp(0.05, -0.012, pr) * vh, amt: dawn * smooth(0.3, 0.85, pr), size: 0.015 };
+    }
 
     // which chapter is the camera on?  s is continuous: 2.5 = half way from world 2 to world 3
     const c = sy + vh / 2;
@@ -291,7 +311,7 @@ function mountAtlas({ first }) {
       const A = Math.min(o.w * 0.48, (o.h * 0.5) / (tiltK + 0.06));
       const a0 = A * 0.19, step = (A - a0) / Math.max(1, ORDER.length - 1);
       const cr = Math.cos(rot), sr = Math.sin(rot);
-      bodies.push({ key: '~star', cfg: home.star, x: cx, y: cy, r: clamp(unit * 0.02, 8, 20), alpha: vis });
+      bodies.push({ key: '~star', cfg: home.star, x: cx, y: cy, r: clamp(unit * 0.034, 11, 34), alpha: vis });
       const back = [], front = [];
       ORDER.forEach((id, k) => {
         const w = WORLDS[id];
@@ -301,7 +321,7 @@ function mountAtlas({ first }) {
         const x = cx + ex * cr - ey * sr, y = cy + ex * sr + ey * cr;
         hot[id] += ((hotId === id ? 1 : 0) - hot[id]) * (1 - Math.exp(-ctx.dt * 6));
         if (hot[id] > 0.004 && hot[id] < 0.996) poke();
-        const base = clamp(unit * 0.0125, 5, 12) * (w.orbit.size || 1) * (1 + 0.16 * Math.sin(th));
+        const base = clamp(unit * 0.021, 7, 21) * (w.orbit.size || 1) * (1 + 0.16 * Math.sin(th));
         const body = {
           key: bodies.some((b) => b.key === id) ? id + '~o' : id, cfg: w.cfg, x, y,
           r: base * (1 + 1.1 * hot[id]), alpha: vis,
@@ -314,7 +334,7 @@ function mountAtlas({ first }) {
     }
 
     const skyFade = runIntro ? smooth(0, 2.2, introT) : 1;
-    return { sky: { ...pal, focus, viewY: skyY(), fade: skyFade }, limb, bodies, orbits };
+    return { sky: { ...pal, focus, viewY: skyY(), fade: skyFade, dim: lerp(1, 0.62, smooth(0.5, 1.1, sy / vh)) }, sun, bodies, orbits, dust: 0.7 };
   };
 
   return {
@@ -336,9 +356,20 @@ function mountWorld() {
     const vw = window.innerWidth, vh = window.innerHeight, sy = window.scrollY, unit = Math.min(vw, vh);
     const portrait = isPortrait(vw, vh);
     const taken = new Set(next ? [next.id] : []);
-    const bodies = slots.bodies(sy, vh, taken);
-    let sky = w ? w.skyc : home.sky, focus = [0.55, 0.35];
-    const own = w && bodies.find((b) => b.key === w.id);
+    const bodies = [];
+    let sky = w ? w.skyc : home.sky, focus = [0.55, 0.35], sun = null;
+    // the opening shot: this world, as large as the lens allows, sinking away slower than the page
+    let own = null;
+    const gone = smooth(0.7, 1.5, sy / vh);
+    if (w && gone < 0.997) {
+      const k = w.cfg.look, shot = portrait ? k.shotM : k.shot, on = still ? 1 : 0.62, s = clamp(sy / vh, 0, 1.6);
+      const squarer = portrait ? 0 : clamp(1.78 - vw / vh, 0, 0.7);      // less room beside the title: step back a little
+      const r = shot.r * unit * (1 - squarer * 0.35) * (still ? 1 : 1 + 0.16 * s);
+      own = { key: w.id, cfg: w.cfg, x: (shot.x + squarer * 0.05) * vw - pointer.x * vw * 0.010, y: (shot.y - squarer * 0.12) * vh - sy * on - pointer.y * vh * 0.008, r, alpha: 1 - gone, light: withLight(w.cfg), turn: still ? 0 : s * 0.5 };
+      bodies.push(own); taken.add(w.id);
+      if (k.sun) sun = { x: own.x + (k.sun[0] + pointer.x * 0.04) * r, y: own.y - (k.sun[1] - pointer.y * 0.03) * r, amt: 0.8 * (1 - gone), size: 0.012 };
+    }
+    bodies.push(...slots.bodies(sy, vh, taken));
     if (own) focus = [(own.x - vw / 2) / (vh / 2), (vh / 2 - own.y) / (vh / 2)];
 
     // the next world rises at the foot of the page
@@ -350,18 +381,24 @@ function mountWorld() {
         const rise = easeIO(near);
         const apex = vh * (1.06 - 0.36 * rise);
         const y = still ? top + vh * 0.7 + R : apex + R;
-        bodies.push({ key: next.id, cfg: next.cfg, x: vw / 2 - pointer.x * vw * 0.004, y, r: R, alpha: smooth(0, 0.3, near), light: norm3([-0.35, 0.9, 0.12]) });
+        bodies.push({ key: next.id, cfg: next.cfg, x: vw / 2 - pointer.x * vw * 0.004, y, r: R, alpha: smooth(0, 0.3, near), light: norm3([-0.42, 0.8, -0.42]) });
         sky = mixSky(sky, next.skyc, smooth(0.15, 0.95, near));
         focus = [lerp(focus[0], 0, near), lerp(focus[1], -0.5, near)];
       }
     }
-    return { sky: { ...sky, focus, viewY: skyY() }, limb: null, bodies, orbits: [] };
+    return { sky: { ...sky, focus, viewY: skyY(), dim: lerp(1, 0.55, smooth(0.35, 1, sy / vh) * (1 - smooth(0.1, 0.8, clamp(1 - (m.onwardTop - sy) / vh, 0, 1)))) }, sun, bodies, orbits: [], dust: 0.8 };
   };
   return { director, measure, unmount() {} };
 }
 
 function mountLost() {
-  const director = () => ({ sky: { ...home.sky, focus: [0, 0], viewY: skyY() }, limb: null, bodies: [], orbits: [] });
+  const director = () => {
+    const vw = window.innerWidth, vh = window.innerHeight, portrait = isPortrait(vw, vh);
+    return {
+      sky: { ...home.sky, density: 0.3, focus: [0.3, 0.2], viewY: skyY() }, orbits: [], dust: 0.6,
+      bodies: [{ key: '~hole', cfg: home.hole, x: vw * 0.5 - pointer.x * vw * 0.008, y: vh * (portrait ? 0.30 : 0.31) - window.scrollY * 0.7, r: Math.min(vw * 0.15, vh * 0.135), alpha: 1, tilt: [0.15 + pointer.y * 0.06, -0.16 + pointer.x * 0.03] }],
+    };
+  };
   return { director, measure() {}, unmount() {} };
 }
 
@@ -380,6 +417,23 @@ function watchReveals() {
 
 // ───────────────────────── the stage: screenshots and play ─────────────────────────
 let playing = null;
+// the picture lights the wall behind it, from its own thumbnail
+function glow(stage, thumb) {
+  if (!thumb) return;
+  let g = stage.querySelector('.stage__glow');
+  if (!g) { g = document.createElement('span'); g.className = 'stage__glow'; g.setAttribute('aria-hidden', 'true'); stage.prepend(g); }
+  g.style.backgroundImage = `url("${thumb.src}")`;
+}
+app.addEventListener('pointermove', (e) => {
+  if (still || e.pointerType === 'touch') return;
+  const card = e.target.closest && e.target.closest('.card');
+  if (!card) return;
+  const r = card.querySelector('.card__cover').getBoundingClientRect();
+  card.classList.add('is-lit');
+  card.style.setProperty('--mx', clamp((e.clientX - r.left) / r.width, 0, 1).toFixed(3));
+  card.style.setProperty('--my', clamp((e.clientY - r.top) / r.height, 0, 1).toFixed(3));
+}, { passive: true });
+app.addEventListener('pointerout', (e) => { const card = e.target.closest && e.target.closest('.card'); if (card && !card.contains(e.relatedTarget)) card.classList.remove('is-lit'); });
 function showShot(stage, k) {
   const thumbs = [...stage.querySelectorAll('.thumb')];
   const img = stage.querySelector('[data-main]');
@@ -391,6 +445,7 @@ function showShot(stage, k) {
   const cap = stage.querySelector('[data-cap]'), count = stage.querySelector('[data-count]');
   if (cap) cap.textContent = t.dataset.cap;
   if (count) count.textContent = `${k + 1} / ${thumbs.length}`;
+  glow(stage, t.querySelector('img'));
   if (img.getAttribute('src') !== t.dataset.src) {
     const next = new Image();
     img.classList.add('is-swapping');
@@ -519,6 +574,7 @@ let resizeWatch = null;
 function mount({ first = false } = {}) {
   const kind = app.dataset.page;
   page = kind === 'atlas' ? mountAtlas({ first }) : kind === 'world' ? mountWorld() : mountLost();
+  app.querySelectorAll('[data-stage]').forEach((st) => glow(st, st.querySelector('.thumb img')));
   page.measure();
   watchReveals();
   syncMotion();
@@ -607,7 +663,7 @@ async function travel(url, { push = true, scroll = null } = {}) {
     app.style.setProperty('--wait', still ? '0ms' : '420ms');
     setTimeout(() => app.style.removeProperty('--wait'), 1600);
     mount();
-    if (from && !still) flight = { from, t0: performance.now(), dur: 2100 };
+    if (from && !still) flight = { from, t0: performance.now(), dur: 2300 };
     app.classList.remove('is-leaving');
 
     const main = document.getElementById('main');

@@ -179,7 +179,7 @@ def cover(w, root: str) -> str:
         return f'<img src="{src(root, w["cover"])}" alt="" width="960" height="600" loading="lazy" decoding="async">'
     icon = f'<img class="blank__icon" src="{src(root, w["icon"])}" alt="" width="96" height="96" loading="lazy" decoding="async">' if w.get("icon") else ""
     return (f'<span class="blank" style="--o-a:{c["colA"]};--o-b:{c["colB"]};--o-c:{c["colC"]}">'
-            f'<span class="blank__orb"></span>{icon}<span class="blank__note">No screenshots yet</span></span>')
+            f'<span class="blank__orb"></span><span class="blank__view" data-emblem="{w["slug"]}" data-view="close" aria-hidden="true"></span>{icon}<span class="blank__note">No screenshots yet</span></span>')
 
 
 def card(w, root: str, i=0) -> str:
@@ -209,7 +209,7 @@ def stage(w, root: str, play=True, auto=False) -> str:
         c = w["render"]
         icon = f'<img class="blank__icon" src="{src(root, w["icon"])}" alt="" width="96" height="96">' if w.get("icon") else ""
         return f"""<div class="stage">
-      <div class="stage__screen stage__screen--empty" data-planet="{w['slug']}" style="--o-a:{c['colA']};--o-b:{c['colB']};--o-c:{c['colC']}">
+      <div class="stage__screen stage__screen--empty" data-planet="{w['slug']}" data-view="close" style="--o-a:{c['colA']};--o-b:{c['colB']};--o-c:{c['colC']}">
         <span class="blank__orb" aria-hidden="true"></span>{icon}
       </div>
       <div class="stage__bar"><p class="stage__cap">No screenshots of {esc(w['name'])} have been published yet. {'What it is and how to run it are below.' if w.get('run') else 'What is in it is described below.'}</p></div>
@@ -403,7 +403,7 @@ def render_world(w) -> str:
       <h1 class="display" data-reveal style="--i:2">{esc(w['name'])}</h1>
       <p class="tagline" data-reveal style="--i:3">{fmt(w['tagline'])}</p>
     </div>
-    {'<span class="store-head__planet" data-planet="' + w['slug'] + '" aria-hidden="true"></span>' if w.get('shots') else ''}
+    <span class="store-head__planet" data-planet="{w['slug']}" aria-hidden="true"></span>
   </header>
 
   <div class="store">

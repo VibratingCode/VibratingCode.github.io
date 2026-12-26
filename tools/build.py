@@ -101,7 +101,7 @@ MARK = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width
 # ───────────────────────── shell ─────────────────────────
 def document(*, title, desc, root, path, page, body, attrs="", og=None, jsonld=None) -> str:
     url = SITE["url"].rstrip("/") + "/" + path.lstrip("/")
-    og_url = SITE["url"].rstrip("/") + "/" + (og or "assets/shots/world-manager/cover.webp")
+    og_url = SITE["url"].rstrip("/") + "/" + (og or "assets/share.jpg")
     ld = f'\n<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     return f"""<!doctype html>
 <html lang="en" class="no-js">

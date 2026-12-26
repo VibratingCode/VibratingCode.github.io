@@ -5,9 +5,9 @@
 // swaps the document's content, and lets the camera glide from wherever
 // a world was to wherever it needs to be next.
 // ════════════════════════════════════════════════════════════════════
-import { createEngine, hex } from './engine.js?v=f26ad0d1a3';
-import { lookFor } from './looks.js?v=f26ad0d1a3';
-import { SITE, HOME, ORDER, WORLDS } from './worlds.data.js?v=f26ad0d1a3';
+import { createEngine, hex } from './engine.js?v=da47cc4303';
+import { lookFor } from './looks.js?v=da47cc4303';
+import { SITE, HOME, ORDER, WORLDS } from './worlds.data.js?v=da47cc4303';
 
 const root = document.documentElement;
 const app = document.getElementById('app');

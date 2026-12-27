@@ -80,7 +80,8 @@
    "lede": "Sublevel nine stopped answering. You have one pistol, a bad contract, and several thousand things between you and the lift.",
    "overview": [
     "You start outside in the rain. Fight through three yards to the front door, go down floor by floor to the thing that lays the eggs, then climb back out while the building grows up behind you. The last stretch is on the back of a pickup or in the door of a helicopter, with everything that is left chasing you.",
-    "Or hold a generator with five survivors who build, heal, trade and shoot beside you. Two stranger places wait off the main road: Ändlös, a furniture store that never ends, and the yellow rooms, where one thing hunts by ear and another only moves when you look away.",
+    "Or hold a generator with five survivors who build, heal, trade and shoot beside you. Or get lost in Ändlös, a furniture store that never ends.",
+    "Or fall through a wall into the Backrooms, a campaign of eight levels. It starts in the yellow rooms and goes on through a car park, pipe tunnels, flooded pool rooms, a hotel and a party that will not let you leave. Every level has its own creatures and its own rule, and somebody owns the place.",
     "Very gory. Gore can be turned down, and the blood can be any colour you like."
    ],
    "figures": [
@@ -89,11 +90,11 @@
      "label": "guns, each its own model"
     },
     {
-     "value": "12",
+     "value": "17",
      "label": "kinds of monster"
     },
     {
-     "value": "7",
+     "value": "9",
      "label": "bosses, each its own fight"
     },
     {
@@ -105,6 +106,10 @@
     {
      "title": "Monsters with tactics",
      "text": "They cut you off, spread out around you, and take the way you are not watching. Shoot the legs off and they crawl. Shoot the head off and some keep walking."
+    },
+    {
+     "title": "Levels with their own rules",
+     "text": "Shoot a car and its alarm draws them off. Pull the plugs and the pools drain. When the music stops, run."
     },
     {
      "title": "Guns that feel different",
@@ -138,20 +143,21 @@
     },
     {
      "label": "Version",
-     "value": "14"
+     "value": "15"
     }
    ],
    "links": {
     "repo": "https://github.com/VibratingCode/carrion-shift"
    },
    "languages": {
-    "GDScript": 848614,
-    "Python": 40011,
-    "GDShader": 27470,
-    "Shell": 5797
+    "GDScript": 1006436,
+    "Python": 52168,
+    "GDShader": 41200,
+    "Shell": 6238,
+    "HTML": 130
    },
    "created": "2026-12-26T04:05:57Z",
-   "pushed": "2026-12-26T23:44:44Z",
+   "pushed": "2026-12-27T10:21:50Z",
    "license": null,
    "accent": [
     "#e0685c",
@@ -248,6 +254,30 @@
      "alt": "Wave 6 at the last generator"
     },
     {
+     "src": "assets/shots/carrion-shift/14.webp",
+     "thumb": "assets/shots/carrion-shift/14-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The Landlord, redecorating",
+     "alt": "The Landlord, redecorating"
+    },
+    {
+     "src": "assets/shots/carrion-shift/15.webp",
+     "thumb": "assets/shots/carrion-shift/15-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The pool rooms. Stay out of the water",
+     "alt": "The pool rooms. Stay out of the water"
+    },
+    {
+     "src": "assets/shots/carrion-shift/16.webp",
+     "thumb": "assets/shots/carrion-shift/16-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The party rooms, while the music plays",
+     "alt": "The party rooms, while the music plays"
+    },
+    {
      "src": "assets/shots/carrion-shift/09.webp",
      "thumb": "assets/shots/carrion-shift/09-t.webp",
      "w": 1600,
@@ -326,6 +356,14 @@
      "h": 720,
      "caption": "Ändlös, after closing time",
      "alt": "Ändlös, after closing time"
+    },
+    {
+     "src": "assets/shots/carrion-shift/17.webp",
+     "thumb": "assets/shots/carrion-shift/17-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The car park, one level down from the yellow rooms",
+     "alt": "The car park, one level down from the yellow rooms"
     },
     {
      "src": "assets/shots/carrion-shift/08.webp",

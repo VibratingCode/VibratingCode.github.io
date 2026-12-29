@@ -82,6 +82,7 @@
     "You start outside in the rain. Fight through three yards to the front door, go down floor by floor to the thing that lays the eggs, then climb back out while the building grows up behind you. The last stretch is on the back of a pickup or in the door of a helicopter, with everything that is left chasing you.",
     "Or hold a generator with five survivors who build, heal, trade and shoot beside you. Or get lost in Ändlös, a furniture store that never ends.",
     "Or fall through a wall into the Backrooms, a campaign of eight levels. It starts in the yellow rooms and goes on through a car park, pipe tunnels, flooded pool rooms, a hotel and a party that will not let you leave. Every level has its own creatures and its own rule, and somebody owns the place.",
+    "Or build your own. The map maker has over 400 pieces, floors stacked on top of each other, doors, waves, bosses, secrets and traps, and your maps can be strung together into a campaign.",
     "Very gory. Gore can be turned down, and the blood can be any colour you like."
    ],
    "figures": [
@@ -108,12 +109,20 @@
      "text": "They cut you off, spread out around you, and take the way you are not watching. Shoot the legs off and they crawl. Shoot the head off and some keep walking."
     },
     {
+     "title": "Remastered monsters",
+     "text": "Every creature has new skin, muscle, bone and cloth, made in Blender. The crew have real faces."
+    },
+    {
      "title": "Levels with their own rules",
      "text": "Shoot a car and its alarm draws them off. Pull the plugs and the pools drain. When the music stops, run."
     },
     {
      "title": "Guns that feel different",
      "text": "From a service pistol to laser, plasma, ion and magma. The Orb Rifle needs no ammunition: every shot takes 10 of your health."
+    },
+    {
+     "title": "A map maker in the box",
+     "text": "Draw a map, press play and walk into it. It is the same tool, pieces and monsters the game uses."
     },
     {
      "title": "Fire that behaves like fire",
@@ -125,11 +134,15 @@
     },
     {
      "title": "Three ways to see it",
-     "text": "From above, over the shoulder or in first person. Up close, guns point where you look, up and down too."
+     "text": "From above, over the shoulder or in first person. Turn, tilt and zoom the view from above until it suits you."
     },
     {
      "title": "A launcher that keeps up",
      "text": "Pick any version and press play. It fetches only what changed."
+    },
+    {
+     "title": "Light or lavish",
+     "text": "Low is far lighter, with handhelds in mind. High and Ultra spend on light, shadows and reflections."
     }
    ],
    "facts": [
@@ -143,21 +156,21 @@
     },
     {
      "label": "Version",
-     "value": "15"
+     "value": "17"
     }
    ],
    "links": {
     "repo": "https://github.com/VibratingCode/carrion-shift"
    },
    "languages": {
-    "GDScript": 1006436,
-    "Python": 52168,
-    "GDShader": 41200,
-    "Shell": 6238,
+    "GDScript": 2126037,
+    "GDShader": 113079,
+    "Python": 70072,
+    "Shell": 8062,
     "HTML": 130
    },
    "created": "2026-12-26T04:05:57Z",
-   "pushed": "2026-12-27T10:21:50Z",
+   "pushed": "2026-12-29T07:45:22Z",
    "license": null,
    "accent": [
     "#e0685c",
@@ -236,6 +249,14 @@
     [
      "Change view",
      "V, or click the left stick"
+    ],
+    [
+     "Turn and tilt the view",
+     "Hold the wheel and move, or hold View and use the right stick"
+    ],
+    [
+     "Zoom",
+     "Ctrl and the wheel, or hold View and press the D-pad"
     ]
    ],
    "run": [
@@ -246,12 +267,36 @@
    "run_note": "Windows may warn you about it, because the file isn't signed. Keyboard and mouse or a controller.",
    "shots": [
     {
+     "src": "assets/shots/carrion-shift/18.webp",
+     "thumb": "assets/shots/carrion-shift/18-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "Reactor ring, on a bad day",
+     "alt": "Reactor ring, on a bad day"
+    },
+    {
+     "src": "assets/shots/carrion-shift/19.webp",
+     "thumb": "assets/shots/carrion-shift/19-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "A husk, close enough to finish",
+     "alt": "A husk, close enough to finish"
+    },
+    {
      "src": "assets/shots/carrion-shift/01.webp",
      "thumb": "assets/shots/carrion-shift/01-t.webp",
      "w": 1600,
      "h": 900,
      "caption": "Wave 6 at the last generator",
      "alt": "Wave 6 at the last generator"
+    },
+    {
+     "src": "assets/shots/carrion-shift/20.webp",
+     "thumb": "assets/shots/carrion-shift/20-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The map maker, halfway through a hospital",
+     "alt": "The map maker, halfway through a hospital"
     },
     {
      "src": "assets/shots/carrion-shift/14.webp",
@@ -306,8 +351,8 @@
      "thumb": "assets/shots/carrion-shift/02-t.webp",
      "w": 1600,
      "h": 900,
-     "caption": "The riot shotgun in first person",
-     "alt": "The riot shotgun in first person"
+     "caption": "The road out, and something about to jump",
+     "alt": "The road out, and something about to jump"
     },
     {
      "src": "assets/shots/carrion-shift/12.webp",
@@ -322,8 +367,8 @@
      "thumb": "assets/shots/carrion-shift/03-t.webp",
      "w": 1600,
      "h": 900,
-     "caption": "The Matriarch, at the bottom of it all",
-     "alt": "The Matriarch, at the bottom of it all"
+     "caption": "Receiving, where every delivery is late",
+     "alt": "Receiving, where every delivery is late"
     },
     {
      "src": "assets/shots/carrion-shift/13.webp",
@@ -352,8 +397,8 @@
     {
      "src": "assets/shots/carrion-shift/07.webp",
      "thumb": "assets/shots/carrion-shift/07-t.webp",
-     "w": 1280,
-     "h": 720,
+     "w": 1600,
+     "h": 900,
      "caption": "Ändlös, after closing time",
      "alt": "Ändlös, after closing time"
     },
@@ -368,8 +413,8 @@
     {
      "src": "assets/shots/carrion-shift/08.webp",
      "thumb": "assets/shots/carrion-shift/08-t.webp",
-     "w": 1280,
-     "h": 720,
+     "w": 1600,
+     "h": 900,
      "caption": "The yellow rooms",
      "alt": "The yellow rooms"
     }

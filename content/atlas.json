@@ -110,7 +110,7 @@
     },
     {
      "title": "Remastered monsters",
-     "text": "Every creature has new skin, muscle, bone and cloth, made in Blender. The crew have real faces."
+     "text": "Every creature has new skin, muscle, bone and cloth, made in Blender. The husk was sculpted again from nothing, organs first. The crew have real faces."
     },
     {
      "title": "Levels with their own rules",
@@ -160,22 +160,22 @@
     },
     {
      "label": "Version",
-     "value": "20"
+     "value": "21"
     }
    ],
    "links": {
     "repo": "https://github.com/VibratingCode/carrion-shift"
    },
    "languages": {
-    "GDScript": 2462943,
-    "Python": 128278,
-    "GDShader": 120239,
+    "GDScript": 2519597,
+    "Python": 129154,
+    "GDShader": 121769,
     "Shell": 10402,
     "C#": 3284,
     "HTML": 130
    },
    "created": "2026-12-26T04:05:57Z",
-   "pushed": "2026-12-30T07:13:26Z",
+   "pushed": "2026-12-30T18:14:25Z",
    "license": null,
    "accent": [
     "#e0685c",
@@ -284,12 +284,12 @@
      "alt": "Reactor ring, on a bad day"
     },
     {
-     "src": "assets/shots/carrion-shift/19.webp",
-     "thumb": "assets/shots/carrion-shift/19-t.webp",
+     "src": "assets/shots/carrion-shift/23.webp",
+     "thumb": "assets/shots/carrion-shift/23-t.webp",
      "w": 1600,
      "h": 900,
-     "caption": "A husk, close enough to finish",
-     "alt": "A husk, close enough to finish"
+     "caption": "Husks, on their way to say hello",
+     "alt": "Husks, on their way to say hello"
     },
     {
      "src": "assets/shots/carrion-shift/22.webp",

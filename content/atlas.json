@@ -82,7 +82,7 @@
     "You start outside in the rain. Fight through three yards to the front door, go down floor by floor to the thing that lays the eggs, then climb back out while the building grows up behind you. The last stretch is on the back of a pickup or in the door of a helicopter, with everything that is left chasing you.",
     "Or hold a generator with five survivors who build, heal, trade and shoot beside you. Or get lost in Ändlös, a furniture store that never ends.",
     "Or fall through a wall into the Backrooms, a campaign of eight levels. It starts in the yellow rooms and goes on through a car park, pipe tunnels, flooded pool rooms, a hotel and a party that will not let you leave. Every level has its own creatures and its own rule, and somebody owns the place.",
-    "Or build your own. The map maker has over 550 pieces, from a school to the Wild West, with open skies, weather, floors stacked on top of each other, doors, waves, bosses, secrets and traps, and your maps can be strung together into a campaign.",
+    "Or build your own. The map maker has over 550 pieces, from a school to the Wild West, with open skies, weather, floors stacked on top of each other, doors, waves, bosses, secrets and traps, and your maps can be strung together into a campaign. Everything you see can be picked and changed, down to the lamp on the ceiling.",
     "Very gory. Gore can be turned down, and the blood can be any colour you like."
    ],
    "figures": [
@@ -122,7 +122,7 @@
     },
     {
      "title": "A map maker in the box",
-     "text": "Draw a map, press play and walk into it. Pick the weather and the hour, raise a ceiling or take it off, and search every piece by name, place or mood."
+     "text": "Draw a map, press play and walk into it. Pick the weather and the hour, raise a ceiling or take it off, hang a lamp where you want it, and make one monster bigger and meaner than the rest."
     },
     {
      "title": "Fire that behaves like fire",
@@ -160,21 +160,22 @@
     },
     {
      "label": "Version",
-     "value": "19"
+     "value": "20"
     }
    ],
    "links": {
     "repo": "https://github.com/VibratingCode/carrion-shift"
    },
    "languages": {
-    "GDScript": 2126037,
-    "GDShader": 113079,
-    "Python": 70072,
-    "Shell": 8062,
+    "GDScript": 2462943,
+    "Python": 128278,
+    "GDShader": 120239,
+    "Shell": 10402,
+    "C#": 3284,
     "HTML": 130
    },
    "created": "2026-12-26T04:05:57Z",
-   "pushed": "2026-12-30T01:27:00Z",
+   "pushed": "2026-12-30T07:13:26Z",
    "license": null,
    "accent": [
     "#e0685c",
@@ -243,6 +244,10 @@
      "Left and right click, or RT and LT"
     ],
     [
+     "Reload the pistol",
+     "R, or View"
+    ],
+    [
      "Dash",
      "Space, or LB"
     ],
@@ -285,6 +290,14 @@
      "h": 900,
      "caption": "A husk, close enough to finish",
      "alt": "A husk, close enough to finish"
+    },
+    {
+     "src": "assets/shots/carrion-shift/22.webp",
+     "thumb": "assets/shots/carrion-shift/22-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "Sixteen rounds, then a fresh magazine",
+     "alt": "Sixteen rounds, then a fresh magazine"
     },
     {
      "src": "assets/shots/carrion-shift/01.webp",

@@ -82,7 +82,8 @@
     "Heat, smoke, oxygen, carbon monoxide and air movement are worked out on the graphics card, so a shut door holds a fire back and a starved room flashes over when you open it.",
     "The nozzle turns through 64 settings between a straight stream and a wide fog, and the hydraulics behind it are real.",
     "Air leaves your set at the rate you are working, and anyone you find is dying on their own clock.",
-    "Calls have different jobs — save the building, get the people out, or both, sometimes against a clock — and the pay and rank between them buy a station that can take on bigger ones."
+    "Calls have different jobs — save the building, get the people out, or both, sometimes against a clock — and the pay and rank between them buy a station that can take on bigger ones.",
+    "Nothing you hear is a recording: the fire is four layers mixed live against what it is doing, the room you are standing in has its own reverb, and a shut door takes the top off the noise behind it."
    ],
    "figures": [
     {
@@ -98,7 +99,7 @@
      "label": "of air, and no more"
     },
     {
-     "value": "8",
+     "value": "10",
      "label": "calls to answer"
     }
    ],
@@ -130,6 +131,14 @@
     {
      "title": "Houses worth searching",
      "text": "Bungalows, two storeys, a narrow three-storey terrace with low ceilings and two flights of stairs, and a house with a cellar where the fire is below you. Some are tidy; some are packed to the ceiling, which is more fuel and less room to work."
+    },
+    {
+     "title": "A fire you can hear",
+     "text": "Every sound is synthesised rather than sampled. The fire is four beds — the pressure you feel, the roar, the crackle, the air being pulled in — mixed live against how hard it is burning where you stand and how much air is moving. A tiled bathroom rings and a carpeted bedroom does not. A wall between you and the fire closes the sound down, and a cylinder going off takes your hearing for a few seconds."
+    },
+    {
+     "title": "Instruments, not a readout",
+     "text": "Cylinder contents are a round gauge with a needle, because that is a reading you take in a quarter of a second. The four lights a real set puts in the corner of your mask are there, going out a quarter at a time. The nozzle is a ring of sixty-four clicks around the crosshair with the cone it is throwing drawn inside it."
     }
    ],
    "facts": [
@@ -143,7 +152,7 @@
     },
     {
      "label": "Version",
-     "value": "0.3.0 beta"
+     "value": "0.4.0 beta"
     }
    ],
    "links": {
@@ -155,7 +164,7 @@
     "Python": 24000
    },
    "created": "2026-12-31T06:00:00Z",
-   "pushed": "2026-12-31T07:00:00Z",
+   "pushed": "2026-12-31T12:35:00Z",
    "license": null,
    "accent": [
     "#ff8a3d",

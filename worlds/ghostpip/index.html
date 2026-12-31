@@ -18,15 +18,15 @@
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
 <link rel="stylesheet" href="https://fonts.bunny.net/css?family=cormorant-garamond:300,300i,400,400i,500|hanken-grotesk:300,400,500|dm-mono:300,400&display=swap">
-<link rel="stylesheet" href="../../assets/css/atlas.css?v=da47cc4303">
+<link rel="stylesheet" href="../../assets/css/atlas.css?v=488bd53e17">
 <script>(function(d){var c=d.className.replace('no-js','js');try{var m=localStorage.getItem('atlas-motion');if(m?m==='off':matchMedia('(prefers-reduced-motion: reduce)').matches)c+=' still'}catch(e){}d.className=c})(document.documentElement)</script>
-<script type="module" src="../../assets/js/app.js?v=da47cc4303"></script>
+<script type="module" src="../../assets/js/app.js?v=488bd53e17"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Ghost PiP", "description": "Click-through picture-in-picture for any window on Windows. Keep watching while you play or work underneath it.", "author": {"@type": "Person", "name": "VibratingCode", "url": "https://github.com/VibratingCode"}, "dateCreated": "2026-10-28T03:20:24Z", "dateModified": "2026-11-01T06:10:19Z", "url": "https://github.com/VibratingCode/GhostPiP"}</script>
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
 <a class="skip" href="#main">Skip to content</a>
-<div id="app" data-page="world" data-root="../../" data-world="ghostpip" data-next="carrion-shift">
+<div id="app" data-page="world" data-root="../../" data-world="ghostpip" data-next="flashover">
 <header class="mast">
   <a class="mast__mark" href="../../" aria-label="VibratingCode, home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><circle cx="12" cy="12" r="3.1" fill="currentColor" stroke="none"/><ellipse class="orbit" cx="12" cy="12" rx="10.5" ry="4.2" transform="rotate(-24 12 12)" opacity=".75"/></svg><span>VibratingCode</span></a>
   <nav class="mast__nav" aria-label="Site">
@@ -135,7 +135,20 @@
   <section class="shelf shelf--more" aria-labelledby="more-title">
     <div class="shelf__head"><h2 class="shelf__title" id="more-title" data-reveal>More to see</h2></div>
     <ul class="cards">
-      <li class="card" data-reveal style="--i:0;--w-a:#8fe89a">
+      <li class="card" data-reveal style="--i:0;--w-a:#e0685c">
+        <a href="../../worlds/carrion-shift/" data-card="carrion-shift">
+          <span class="card__cover"><img src="../../assets/shots/carrion-shift/cover.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
+          <span class="card__body">
+            <span class="card__text">
+              <span class="card__name">Carrion Shift</span>
+              <span class="card__tag">Clock in. Clean up. <em>Mind the blood.</em></span>
+              <span class="label">Game <i>·</i> Windows · Godot 4.7</span>
+            </span>
+            <span class="card__emblem" data-emblem="carrion-shift" aria-hidden="true"></span>
+          </span>
+        </a>
+      </li>
+      <li class="card" data-reveal style="--i:1;--w-a:#8fe89a">
         <a href="../../worlds/last-orbit/" data-card="last-orbit">
           <span class="card__cover"><img src="../../assets/shots/last-orbit/cover.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
           <span class="card__body">
@@ -148,7 +161,7 @@
           </span>
         </a>
       </li>
-      <li class="card" data-reveal style="--i:1;--w-a:#e8b878">
+      <li class="card" data-reveal style="--i:2;--w-a:#e8b878">
         <a href="../../worlds/night-cessna/" data-card="night-cessna">
           <span class="card__cover"><img src="../../assets/shots/night-cessna/cover.webp" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
           <span class="card__body">
@@ -161,27 +174,14 @@
           </span>
         </a>
       </li>
-      <li class="card" data-reveal style="--i:2;--w-a:#d9dbe0">
-        <a href="../../worlds/gunshipgame/" data-card="gunshipgame">
-          <span class="card__cover"><img src="https://raw.githubusercontent.com/VibratingCode/Gunshipgame/main/docs/shot_jdam.jpg" alt="" width="960" height="600" loading="lazy" decoding="async"></span>
-          <span class="card__body">
-            <span class="card__text">
-              <span class="card__name">Gunship: Overwatch</span>
-              <span class="card__tag">Hold the last refuge from above.</span>
-              <span class="label">Game <i>·</i> Windows · Godot 4.7</span>
-            </span>
-            <span class="card__emblem" data-emblem="gunshipgame" aria-hidden="true"></span>
-          </span>
-        </a>
-      </li>
     </ul>
   </section>
 
   <nav class="onward" aria-label="Next project">
-    <a href="../carrion-shift/">
+    <a href="../flashover/">
       <span class="label" data-reveal>Next <i>·</i> Game <i>·</i> Windows · Godot 4.7</span>
-      <span class="display" data-reveal style="--i:1">Carrion Shift</span>
-      <span class="tagline" data-reveal style="--i:2">Clock in. Clean up. <em>Mind the blood.</em></span>
+      <span class="display" data-reveal style="--i:1">Flashover</span>
+      <span class="tagline" data-reveal style="--i:2">Get them out. <em>Then put it out.</em></span>
       <span class="link onward__go" data-reveal style="--i:3">Continue <span class="arrow" aria-hidden="true">→</span></span>
     </a>
   </nav>

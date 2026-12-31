@@ -8,7 +8,7 @@
 // The engine knows nothing about pages. A "director" function hands it a
 // scene description every frame; the engine only draws it.
 // ════════════════════════════════════════════════════════════════════
-import { QUAD_VS, VOLUME_FS, UNPACK_FS, NEBULA_FS, SKY_FS, WORLD_FS, STATION_FS, HOLE_FS, POINTS_VS, POINTS_FS, ORBIT_VS, ORBIT_FS, DOWN_FS, UP_FS, STREAK_FS, COMPOSITE_FS } from './shaders.js?v=da47cc4303';
+import { QUAD_VS, VOLUME_FS, UNPACK_FS, NEBULA_FS, SKY_FS, WORLD_FS, STATION_FS, HOLE_FS, POINTS_VS, POINTS_FS, ORBIT_VS, ORBIT_FS, DOWN_FS, UP_FS, STREAK_FS, COMPOSITE_FS } from './shaders.js?v=488bd53e17';
 
 const ORBIT_SEGMENTS = 160;
 const NEBULA_DIVISOR = 4;

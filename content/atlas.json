@@ -21,7 +21,7 @@
   "cue": "Have a look",
   "index_label": "Index",
   "index_title": "Everything, *in one place*",
-  "index_lede": "All eleven projects, each on its own orbit.",
+  "index_lede": "All twelve projects, each on its own orbit.",
   "sky": {
    "void": "#05060a",
    "c1": "#7f8fb8",
@@ -70,6 +70,250 @@
   ]
  },
  "worlds": [
+  {
+   "slug": "flashover",
+   "repo": "flashover",
+   "name": "Flashover",
+   "kind": "Game",
+   "tagline": "Get them out. *Then put it out.*",
+   "gist": "First-person house firefighting with a fire that is simulated rather than scripted.",
+   "lede": "The house is alight and somebody is still inside. You have a hose, a bottle of air, and a crew on the radio.",
+   "overview": [
+    "Heat, smoke, oxygen, carbon monoxide and air movement are worked out on the graphics card, so a shut door holds a fire back and a starved room flashes over when you open it.",
+    "The nozzle turns through 64 settings between a straight stream and a wide fog, and the hydraulics behind it are real.",
+    "Air leaves your set at the rate you are working, and anyone you find is dying on their own clock.",
+    "Calls have different jobs — save the building, get the people out, or both, sometimes against a clock — and the pay and rank between them buy a station that can take on bigger ones."
+   ],
+   "figures": [
+    {
+     "value": "64",
+     "label": "nozzle settings"
+    },
+    {
+     "value": "28k",
+     "label": "cells of fire, 24 times a second"
+    },
+    {
+     "value": "1800 L",
+     "label": "of air, and no more"
+    },
+    {
+     "value": "8",
+     "label": "calls to answer"
+    }
+   ],
+   "features": [
+    {
+     "title": "A fire, not an animation",
+     "text": "Temperature, soot, oxygen, fuel gas and carbon monoxide move through the house on the graphics card. Shut a door and the fire behind it starves; open it and the room takes the air it was waiting for."
+    },
+    {
+     "title": "A nozzle with 64 settings",
+     "text": "Pump pressure less friction loss down the line gives the pressure at the tip, which sets the flow, the droplet size, the reach, the cone and the kick you have to hold. Fine droplets boil in hot gas and take the heat with them; a straight stream carries to the seat of the fire instead."
+    },
+    {
+     "title": "A body that can fail",
+     "text": "Air goes out of the set at the rate you work, from 24 litres a minute standing still to over 120 running with someone on your shoulder. Heat soaks through the kit, burns build up, and exertion compounds."
+    },
+    {
+     "title": "A crew on the radio",
+     "text": "Your partner and the pump operator take orders. They find their own way through the house, open doors, search room by room, carry people out, and change the pump pressure for you."
+    },
+    {
+     "title": "A job, not just a fire",
+     "text": "Some calls are an empty house and the building is all you have to save. Some are a write-off and you are there for the people only. If you never get on top of it the whole place goes, the evacuation tones sound, and you have thirty seconds to be outside."
+    },
+    {
+     "title": "A station you build",
+     "text": "Every call pays and earns rank. Between them you buy bigger cylinders, kit that holds the heat off, a 65 mm line, a stronger pump, and in the end a second firefighter — each one changing the simulation rather than a number."
+    },
+    {
+     "title": "Houses worth searching",
+     "text": "Bungalows, two storeys, a narrow three-storey terrace with low ceilings and two flights of stairs, and a house with a cellar where the fire is below you. Some are tidy; some are packed to the ceiling, which is more fuel and less room to work."
+    }
+   ],
+   "facts": [
+    {
+     "label": "Platform",
+     "value": "Windows"
+    },
+    {
+     "label": "Engine",
+     "value": "Godot 4.7"
+    },
+    {
+     "label": "Version",
+     "value": "0.3.0 beta"
+    }
+   ],
+   "links": {
+    "repo": "https://github.com/VibratingCode/flashover"
+   },
+   "languages": {
+    "GDScript": 331000,
+    "GLSL": 41000,
+    "Python": 24000
+   },
+   "created": "2026-12-31T06:00:00Z",
+   "pushed": "2026-12-31T07:00:00Z",
+   "license": null,
+   "accent": [
+    "#ff8a3d",
+    "#ffc27a"
+   ],
+   "render": {
+    "type": 1,
+    "seed": 5.7,
+    "colA": "#120603",
+    "colB": "#7a2c0c",
+    "colC": "#ff8a3d",
+    "colD": "#ffe0b0",
+    "atmo": "#ff9a4a",
+    "atmoAmt": 0.72,
+    "light": [
+     -0.6,
+     0.4,
+     0.55
+    ],
+    "spin": 0.02,
+    "tilt": 0.2,
+    "ring": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "sky": {
+    "c1": "#c86a2e",
+    "c2": "#6a4a5e",
+    "c3": "#ffd1a0",
+    "density": 0.5
+   },
+   "shot": {
+    "x": 0.72,
+    "y": 0.5,
+    "r": 0.33
+   },
+   "shotM": {
+    "x": 0.5,
+    "y": 0.3,
+    "r": 0.36
+   },
+   "hero": {
+    "x": 0.7,
+    "y": 0.46,
+    "r": 0.33
+   },
+   "heroM": {
+    "x": 0.5,
+    "y": 0.29,
+    "r": 0.34
+   },
+   "orbit": {},
+   "platform": "Windows · Godot 4.7",
+   "shelf": "download",
+   "status": "Playable beta",
+   "controls": [
+    [
+     "Move, hurry",
+     "WASD and Shift, or the left stick"
+    ],
+    [
+     "Look and aim",
+     "Mouse, or the right stick"
+    ],
+    [
+     "Spray, swing the axe",
+     "Left click, or RT"
+    ],
+    [
+     "Nozzle, one click",
+     "Q and R, or the wheel, or D-pad up and down"
+    ],
+    [
+     "Open it right out to fog",
+     "Hold LT, and it springs back"
+    ],
+    [
+     "Snap: straight to fog and back",
+     "Right click, or X"
+    ],
+    [
+     "Radio the crew",
+     "Tab, or click the right stick"
+    ],
+    [
+     "Doors, people, hydrant, gas",
+     "E, or A"
+    ],
+    [
+     "Crouch",
+     "C or Ctrl, or B"
+    ],
+    [
+     "Helmet lamp",
+     "F, or Y"
+    ]
+   ],
+   "run": [
+    "Download `Flashover-windows.zip` from the Releases page on GitHub.",
+    "Unzip it and run `Flashover.exe`.",
+    "Needs a graphics card or chip with Vulkan. A gamepad is picked up as soon as you touch it."
+   ],
+   "run_note": "Windows may warn you about it, because the file isn't signed: choose *More info*, then *Run anyway*. On a handheld, choose *Options > Graphics: handheld*.",
+   "cover": "assets/shots/flashover/cover.webp",
+   "shots": [
+    {
+     "src": "assets/shots/flashover/burning.webp",
+     "thumb": "assets/shots/flashover/burning-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The living room gone, and the smoke layer banked down to the door frame",
+     "alt": "The living room gone, and the smoke layer banked down to the door frame"
+    },
+    {
+     "src": "assets/shots/flashover/stream.webp",
+     "thumb": "assets/shots/flashover/stream-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "Click one: a straight stream, into the seat of it",
+     "alt": "Click one: a straight stream, into the seat of it"
+    },
+    {
+     "src": "assets/shots/flashover/fog.webp",
+     "thumb": "assets/shots/flashover/fog-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "Click forty-one: wide enough to cool the gas and shield you",
+     "alt": "Click forty-one: wide enough to cool the gas and shield you"
+    },
+    {
+     "src": "assets/shots/flashover/steam.webp",
+     "thumb": "assets/shots/flashover/steam-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "What a room looks like when the water turns to steam",
+     "alt": "What a room looks like when the water turns to steam"
+    },
+    {
+     "src": "assets/shots/flashover/thermal.webp",
+     "thumb": "assets/shots/flashover/thermal-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The thermal camera sees heat through smoke",
+     "alt": "The thermal camera sees heat through smoke"
+    },
+    {
+     "src": "assets/shots/flashover/street.webp",
+     "thumb": "assets/shots/flashover/street-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "Engine Four on scene, and the house already going",
+     "alt": "Engine Four on scene, and the house already going"
+    }
+   ]
+  },
   {
    "slug": "carrion-shift",
    "repo": "carrion-shift",

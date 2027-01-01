@@ -345,6 +345,10 @@ def render_world(w) -> str:
         acts.append(f'<button class="btn btn--light" type="button" data-play-go><span class="stage__tri" aria-hidden="true"></span>{"Play" if game else "Open"} it here</button>')
         acts.append(out_link(live, "Open in a new tab"))
         acts.append(out_link(links["repo"], "Source on GitHub"))
+    elif links.get("download"):
+        # a direct file: it downloads where you are, so no new tab
+        acts.append(f'<a class="btn btn--light" href="{esc(links["download"])}" rel="noopener">{esc(links.get("download_label", "Download"))} <span class="arrow" aria-hidden="true">↓</span></a>')
+        if links.get("repo"): acts.append(out_link(links["repo"], "Source on GitHub"))
     elif links.get("repo"):
         acts.append(out_link(links["repo"], "Get it on GitHub", "btn btn--light"))
     else:

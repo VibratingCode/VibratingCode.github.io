@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Flashover — VibratingCode</title>
-<meta name="description" content="First-person house firefighting with a fire that is simulated rather than scripted.">
+<meta name="description" content="First-person firefighting with a fire that is simulated rather than scripted: houses, cars, a school, a hospital and a shopping arcade.">
 <meta name="theme-color" content="#05060a">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://vibratingcode.github.io/worlds/flashover/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="VibratingCode">
 <meta property="og:title" content="Flashover — VibratingCode">
-<meta property="og:description" content="First-person house firefighting with a fire that is simulated rather than scripted.">
+<meta property="og:description" content="First-person firefighting with a fire that is simulated rather than scripted: houses, cars, a school, a hospital and a shopping arcade.">
 <meta property="og:url" content="https://vibratingcode.github.io/worlds/flashover/">
 <meta property="og:image" content="https://vibratingcode.github.io/assets/shots/flashover/cover.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="../../assets/css/atlas.css?v=488bd53e17">
 <script>(function(d){var c=d.className.replace('no-js','js');try{var m=localStorage.getItem('atlas-motion');if(m?m==='off':matchMedia('(prefers-reduced-motion: reduce)').matches)c+=' still'}catch(e){}d.className=c})(document.documentElement)</script>
 <script type="module" src="../../assets/js/app.js?v=488bd53e17"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Flashover", "description": "First-person house firefighting with a fire that is simulated rather than scripted.", "author": {"@type": "Person", "name": "VibratingCode", "url": "https://github.com/VibratingCode"}, "dateCreated": "2026-12-31T06:00:00Z", "dateModified": "2026-12-31T12:35:00Z", "url": "https://github.com/VibratingCode/flashover"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Flashover", "description": "First-person firefighting with a fire that is simulated rather than scripted: houses, cars, a school, a hospital and a shopping arcade.", "author": {"@type": "Person", "name": "VibratingCode", "url": "https://github.com/VibratingCode"}, "dateCreated": "2026-12-31T06:00:00Z", "dateModified": "2026-12-31T22:10:00Z", "url": "https://github.com/VibratingCode/flashover"}</script>
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
@@ -58,28 +58,34 @@
         <span class="stage__tools">
           <button class="stage__tool" type="button" data-full hidden>Full screen</button>
           <button class="stage__tool" type="button" data-stop hidden>Close</button>
-          <span class="stage__count" data-count aria-hidden="true">1 / 6</span>
+          <span class="stage__count" data-count aria-hidden="true">1 / 12</span>
         </span>
       </div>
       <div class="stage__thumbs" role="group" aria-label="Screenshots of Flashover">
-        <button class="thumb is-on" type="button" data-shot="0" data-src="../../assets/shots/flashover/burning.webp" data-cap="The living room gone, and the smoke layer banked down to the door frame" aria-pressed="true" aria-label="Screenshot 1 of 6: The living room gone, and the smoke layer banked down to the door frame"><img src="../../assets/shots/flashover/burning-t.webp" alt="" loading="lazy" decoding="async"></button>
-        <button class="thumb" type="button" data-shot="1" data-src="../../assets/shots/flashover/stream.webp" data-cap="Click one: a straight stream, into the seat of it" aria-pressed="false" aria-label="Screenshot 2 of 6: Click one: a straight stream, into the seat of it"><img src="../../assets/shots/flashover/stream-t.webp" alt="" loading="lazy" decoding="async"></button>
-        <button class="thumb" type="button" data-shot="2" data-src="../../assets/shots/flashover/fog.webp" data-cap="Click forty-one: wide enough to cool the gas and shield you" aria-pressed="false" aria-label="Screenshot 3 of 6: Click forty-one: wide enough to cool the gas and shield you"><img src="../../assets/shots/flashover/fog-t.webp" alt="" loading="lazy" decoding="async"></button>
-        <button class="thumb" type="button" data-shot="3" data-src="../../assets/shots/flashover/steam.webp" data-cap="What a room looks like when the water turns to steam" aria-pressed="false" aria-label="Screenshot 4 of 6: What a room looks like when the water turns to steam"><img src="../../assets/shots/flashover/steam-t.webp" alt="" loading="lazy" decoding="async"></button>
-        <button class="thumb" type="button" data-shot="4" data-src="../../assets/shots/flashover/thermal.webp" data-cap="The thermal camera sees heat through smoke" aria-pressed="false" aria-label="Screenshot 5 of 6: The thermal camera sees heat through smoke"><img src="../../assets/shots/flashover/thermal-t.webp" alt="" loading="lazy" decoding="async"></button>
-        <button class="thumb" type="button" data-shot="5" data-src="../../assets/shots/flashover/street.webp" data-cap="Engine Four on scene, and the house already going" aria-pressed="false" aria-label="Screenshot 6 of 6: Engine Four on scene, and the house already going"><img src="../../assets/shots/flashover/street-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb is-on" type="button" data-shot="0" data-src="../../assets/shots/flashover/burning.webp" data-cap="The living room gone, and the smoke layer banked down to the door frame" aria-pressed="true" aria-label="Screenshot 1 of 12: The living room gone, and the smoke layer banked down to the door frame"><img src="../../assets/shots/flashover/burning-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="1" data-src="../../assets/shots/flashover/drive.webp" data-cap="A car alight on the drive, nose against the garage door, and the house starting to take" aria-pressed="false" aria-label="Screenshot 2 of 12: A car alight on the drive, nose against the garage door, and the house starting to take"><img src="../../assets/shots/flashover/drive-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="2" data-src="../../assets/shots/flashover/road.webp" data-cap="Two cars in the road, fuel burning under both, and somebody down beside it" aria-pressed="false" aria-label="Screenshot 3 of 12: Two cars in the road, fuel burning under both, and somebody down beside it"><img src="../../assets/shots/flashover/road-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="3" data-src="../../assets/shots/flashover/aerial.webp" data-cap="The turntable ladder run out to a bedroom window" aria-pressed="false" aria-label="Screenshot 4 of 12: The turntable ladder run out to a bedroom window"><img src="../../assets/shots/flashover/aerial-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="4" data-src="../../assets/shots/flashover/stream.webp" data-cap="Click one: a straight stream, into the seat of it" aria-pressed="false" aria-label="Screenshot 5 of 12: Click one: a straight stream, into the seat of it"><img src="../../assets/shots/flashover/stream-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="5" data-src="../../assets/shots/flashover/fog.webp" data-cap="Click forty-one: wide enough to cool the gas and shield you" aria-pressed="false" aria-label="Screenshot 6 of 12: Click forty-one: wide enough to cool the gas and shield you"><img src="../../assets/shots/flashover/fog-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="6" data-src="../../assets/shots/flashover/school.webp" data-cap="A primary school on two floors: bigger than any house, and longer to search" aria-pressed="false" aria-label="Screenshot 7 of 12: A primary school on two floors: bigger than any house, and longer to search"><img src="../../assets/shots/flashover/school-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="7" data-src="../../assets/shots/flashover/ward.webp" data-cap="A hospital ward. The people you are looking for are in bed" aria-pressed="false" aria-label="Screenshot 8 of 12: A hospital ward. The people you are looking for are in bed"><img src="../../assets/shots/flashover/ward-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="8" data-src="../../assets/shots/flashover/arcade.webp" data-cap="A shopping arcade: open shopfronts on one concourse, so smoke from one is in all of them" aria-pressed="false" aria-label="Screenshot 9 of 12: A shopping arcade: open shopfronts on one concourse, so smoke from one is in all of them"><img src="../../assets/shots/flashover/arcade-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="9" data-src="../../assets/shots/flashover/steam.webp" data-cap="What a room looks like when the water turns to steam" aria-pressed="false" aria-label="Screenshot 10 of 12: What a room looks like when the water turns to steam"><img src="../../assets/shots/flashover/steam-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="10" data-src="../../assets/shots/flashover/thermal.webp" data-cap="The thermal camera sees heat through smoke" aria-pressed="false" aria-label="Screenshot 11 of 12: The thermal camera sees heat through smoke"><img src="../../assets/shots/flashover/thermal-t.webp" alt="" loading="lazy" decoding="async"></button>
+        <button class="thumb" type="button" data-shot="11" data-src="../../assets/shots/flashover/street.webp" data-cap="Engine Four on scene, and the house already going" aria-pressed="false" aria-label="Screenshot 12 of 12: Engine Four on scene, and the house already going"><img src="../../assets/shots/flashover/street-t.webp" alt="" loading="lazy" decoding="async"></button>
       </div>
     </div>
     </div>
     <aside class="buybox" data-reveal style="--i:5" aria-label="About Flashover">
-      <p class="buybox__gist">First-person house firefighting with a fire that is simulated rather than scripted.</p>
+      <p class="buybox__gist">First-person firefighting with a fire that is simulated rather than scripted: houses, cars, a school, a hospital and a shopping arcade.</p>
       <p class="buybox__acts"><a class="btn btn--light" href="https://github.com/VibratingCode/flashover" target="_blank" rel="noopener">Get it on GitHub <span class="arrow arrow--out" aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
       <dl class="facts facts--tight">
         <div><dt>Platform</dt><dd>Windows</dd></div>
         <div><dt>Engine</dt><dd>Godot 4.7</dd></div>
-        <div><dt>Version</dt><dd>0.4.0 beta</dd></div>
+        <div><dt>Version</dt><dd>0.6.0 beta</dd></div>
         <div><dt>Started</dt><dd><time datetime="2026-12-31T06:00:00Z">31 Dec 2026</time></dd></div>
-        <div><dt>Last update</dt><dd><time datetime="2026-12-31T12:35:00Z" data-live="pushed" data-repo="flashover" data-format="long">31 Dec 2026</time></dd></div>
+        <div><dt>Last update</dt><dd><time datetime="2026-12-31T22:10:00Z" data-live="pushed" data-repo="flashover" data-format="long">31 Dec 2026</time></dd></div>
         <div><dt>Licence</dt><dd>Not stated</dd></div>
       </dl>
       <div class="buybox__made">
@@ -92,12 +98,13 @@
   <section class="passage" aria-labelledby="p-about">
     <h2 class="label" id="p-about" data-reveal>About</h2>
     <div class="passage__main">
-      <p class="lede" data-reveal>The house is alight and somebody is still inside. You have a hose, a bottle of air, and a crew on the radio.</p>
+      <p class="lede" data-reveal>The building is alight and somebody is still inside. You have a hose, a bottle of air, a crew on the radio, and a station that grows from a volunteer company into a regional service.</p>
       <div class="prose" data-reveal style="--i:1">
         <p>Heat, smoke, oxygen, carbon monoxide and air movement are worked out on the graphics card, so a shut door holds a fire back and a starved room flashes over when you open it.</p>
         <p>The nozzle turns through 64 settings between a straight stream and a wide fog, and the hydraulics behind it are real.</p>
         <p>Air leaves your set at the rate you are working, and anyone you find is dying on their own clock.</p>
-        <p>Calls have different jobs — save the building, get the people out, or both, sometimes against a clock — and the pay and rank between them buy a station that can take on bigger ones.</p>
+        <p>Twenty-two calls and one that is different every time: house fires, a car on a drive, two cars and running fuel in the road, an electric car whose battery keeps relighting the fire, a school, a hospital with patients in bed, and a shopping arcade.</p>
+        <p>You start as a volunteer company with a second-hand engine. Pay and rank buy a station of 65 items across three eras: foam, a deck gun, ladders, a second firefighter, and in the end the turntable.</p>
         <p>Nothing you hear is a recording: the fire is four layers mixed live against what it is doing, the room you are standing in has its own reverb, and a shut door takes the top off the noise behind it.</p>
       </div>
     </div>
@@ -107,9 +114,9 @@
     <div class="passage__main">
       <ul class="figures">
         <li class="figure" data-reveal style="--i:0"><span class="figure__n">64</span><span class="label">nozzle settings</span></li>
-        <li class="figure" data-reveal style="--i:1"><span class="figure__n">28k</span><span class="label">cells of fire, 24 times a second</span></li>
+        <li class="figure" data-reveal style="--i:1"><span class="figure__n">72k</span><span class="label">cells of fire on the biggest call</span></li>
         <li class="figure" data-reveal style="--i:2"><span class="figure__n">1800 L</span><span class="label">of air, and no more</span></li>
-        <li class="figure" data-reveal style="--i:3"><span class="figure__n">10</span><span class="label">calls to answer</span></li>
+        <li class="figure" data-reveal style="--i:3"><span class="figure__n">23</span><span class="label">calls to answer</span></li>
       </ul>
     </div>
   </section>
@@ -120,12 +127,14 @@
         <li data-reveal><h3>A fire, not an animation</h3><p>Temperature, soot, oxygen, fuel gas and carbon monoxide move through the house on the graphics card. Shut a door and the fire behind it starves; open it and the room takes the air it was waiting for.</p></li>
         <li data-reveal><h3>A nozzle with 64 settings</h3><p>Pump pressure less friction loss down the line gives the pressure at the tip, which sets the flow, the droplet size, the reach, the cone and the kick you have to hold. Fine droplets boil in hot gas and take the heat with them; a straight stream carries to the seat of the fire instead.</p></li>
         <li data-reveal><h3>A body that can fail</h3><p>Air goes out of the set at the rate you work, from 24 litres a minute standing still to over 120 running with someone on your shoulder. Heat soaks through the kit, burns build up, and exertion compounds.</p></li>
-        <li data-reveal><h3>A crew on the radio</h3><p>Your partner and the pump operator take orders. They find their own way through the house, open doors, search room by room, carry people out, and change the pump pressure for you.</p></li>
+        <li data-reveal><h3>A crew on the radio</h3><p>Your partner and the pump operator take orders, one key each on a card laid out round W A S D. They are as solid as you are: they use the doors and the stairs, cannot pass through a wall or a locked door, search room by room, carry people out, pitch a ladder to the window you are looking at, and change the pump pressure for you.</p></li>
         <li data-reveal><h3>A job, not just a fire</h3><p>Some calls are an empty house and the building is all you have to save. Some are a write-off and you are there for the people only. If you never get on top of it the whole place goes, the evacuation tones sound, and you have thirty seconds to be outside.</p></li>
-        <li data-reveal><h3>A station you build</h3><p>Every call pays and earns rank. Between them you buy bigger cylinders, kit that holds the heat off, a 65 mm line, a stronger pump, and in the end a second firefighter — each one changing the simulation rather than a number.</p></li>
-        <li data-reveal><h3>Houses worth searching</h3><p>Bungalows, two storeys, a narrow three-storey terrace with low ceilings and two flights of stairs, and a house with a cellar where the fire is below you. Some are tidy; some are packed to the ceiling, which is more fuel and less room to work.</p></li>
+        <li data-reveal><h3>Not only houses</h3><p>A car fire lets its tyres go one at a time and then the struts. Fuel running in the road is a foam job, and the people lying beside it come first. An electric car keeps relighting what you have just put out until you get the line low under the sill and hold it there. Each is its own problem, not a house fire with a different picture.</p></li>
+        <li data-reveal><h3>Ladders</h3><p>A ground ladder off the side of the engine and, later, the turntable on top of it. Ask for one on the radio, climb it a rung at a time, take the glass out at the top and go in — and bring someone back down it when the stairs are gone.</p></li>
+        <li data-reveal><h3>A station you build</h3><p>Every call pays and earns rank. You begin as a volunteer company that can get people out of a house and not much more. A charter makes you a career department with a modern engine, foam, a deck gun, a ground ladder and a second firefighter; another makes you a regional service with the turntable and the far end of the kit. Sixty-five items, each one changing the simulation rather than a number.</p></li>
+        <li data-reveal><h3>Places worth searching</h3><p>Bungalows, two storeys, a narrow three-storey terrace, and a house with a cellar where the fire is below you. Then the ones that are not houses: a primary school with a corridor of classrooms on each of two floors, a cottage hospital with an oxygen store two doors from the kitchen, and a shopping arcade where every shop opens onto the same concourse.</p></li>
         <li data-reveal><h3>A fire you can hear</h3><p>Every sound is synthesised rather than sampled. The fire is four beds — the pressure you feel, the roar, the crackle, the air being pulled in — mixed live against how hard it is burning where you stand and how much air is moving. A tiled bathroom rings and a carpeted bedroom does not. A wall between you and the fire closes the sound down, and a cylinder going off takes your hearing for a few seconds.</p></li>
-        <li data-reveal><h3>Instruments, not a readout</h3><p>Cylinder contents are a round gauge with a needle, because that is a reading you take in a quarter of a second. The four lights a real set puts in the corner of your mask are there, going out a quarter at a time. The nozzle is a ring of sixty-four clicks around the crosshair with the cone it is throwing drawn inside it.</p></li>
+        <li data-reveal><h3>A helmet camera, or instruments</h3><p>The view is a helmet camera with the readings in brackets down one side: air, pressure at the tip, foam on or off, how much hose is off the bed. If you would rather have instruments, they are one option away: a round cylinder gauge with a needle, the four lights a real set puts in the corner of your mask, and the nozzle as a ring of sixty-four clicks round the crosshair.</p></li>
       </ol>
     </div>
   </section>
@@ -140,7 +149,9 @@
           <tr><th scope="row">Nozzle, one click</th><td>Q and R, or the wheel, or D-pad up and down</td></tr>
           <tr><th scope="row">Open it right out to fog</th><td>Hold LT, and it springs back</td></tr>
           <tr><th scope="row">Snap: straight to fog and back</th><td>Right click, or X</td></tr>
-          <tr><th scope="row">Radio the crew</th><td>Tab, or click the right stick</td></tr>
+          <tr><th scope="row">Radio the crew</th><td>Space or Tab and then one key, or click the right stick and then one button</td></tr>
+          <tr><th scope="row">Haul the slack in on the line</th><td>H, or hold View</td></tr>
+          <tr><th scope="row">Ladder to a window</th><td>Radio card then V or RB; E or A at its foot, W and S to climb</td></tr>
           <tr><th scope="row">Doors, people, hydrant, gas</th><td>E, or A</td></tr>
           <tr><th scope="row">Crouch</th><td>C or Ctrl, or B</td></tr>
           <tr><th scope="row">Helmet lamp</th><td>F, or Y</td></tr>

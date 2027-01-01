@@ -76,13 +76,14 @@
    "name": "Flashover",
    "kind": "Game",
    "tagline": "Get them out. *Then put it out.*",
-   "gist": "First-person house firefighting with a fire that is simulated rather than scripted.",
-   "lede": "The house is alight and somebody is still inside. You have a hose, a bottle of air, and a crew on the radio.",
+   "gist": "First-person firefighting with a fire that is simulated rather than scripted: houses, cars, a school, a hospital and a shopping arcade.",
+   "lede": "The building is alight and somebody is still inside. You have a hose, a bottle of air, a crew on the radio, and a station that grows from a volunteer company into a regional service.",
    "overview": [
     "Heat, smoke, oxygen, carbon monoxide and air movement are worked out on the graphics card, so a shut door holds a fire back and a starved room flashes over when you open it.",
     "The nozzle turns through 64 settings between a straight stream and a wide fog, and the hydraulics behind it are real.",
     "Air leaves your set at the rate you are working, and anyone you find is dying on their own clock.",
-    "Calls have different jobs — save the building, get the people out, or both, sometimes against a clock — and the pay and rank between them buy a station that can take on bigger ones.",
+    "Twenty-two calls and one that is different every time: house fires, a car on a drive, two cars and running fuel in the road, an electric car whose battery keeps relighting the fire, a school, a hospital with patients in bed, and a shopping arcade.",
+    "You start as a volunteer company with a second-hand engine. Pay and rank buy a station of 65 items across three eras: foam, a deck gun, ladders, a second firefighter, and in the end the turntable.",
     "Nothing you hear is a recording: the fire is four layers mixed live against what it is doing, the room you are standing in has its own reverb, and a shut door takes the top off the noise behind it."
    ],
    "figures": [
@@ -91,15 +92,15 @@
      "label": "nozzle settings"
     },
     {
-     "value": "28k",
-     "label": "cells of fire, 24 times a second"
+     "value": "72k",
+     "label": "cells of fire on the biggest call"
     },
     {
      "value": "1800 L",
      "label": "of air, and no more"
     },
     {
-     "value": "10",
+     "value": "23",
      "label": "calls to answer"
     }
    ],
@@ -118,27 +119,35 @@
     },
     {
      "title": "A crew on the radio",
-     "text": "Your partner and the pump operator take orders. They find their own way through the house, open doors, search room by room, carry people out, and change the pump pressure for you."
+     "text": "Your partner and the pump operator take orders, one key each on a card laid out round W A S D. They are as solid as you are: they use the doors and the stairs, cannot pass through a wall or a locked door, search room by room, carry people out, pitch a ladder to the window you are looking at, and change the pump pressure for you."
     },
     {
      "title": "A job, not just a fire",
      "text": "Some calls are an empty house and the building is all you have to save. Some are a write-off and you are there for the people only. If you never get on top of it the whole place goes, the evacuation tones sound, and you have thirty seconds to be outside."
     },
     {
-     "title": "A station you build",
-     "text": "Every call pays and earns rank. Between them you buy bigger cylinders, kit that holds the heat off, a 65 mm line, a stronger pump, and in the end a second firefighter — each one changing the simulation rather than a number."
+     "title": "Not only houses",
+     "text": "A car fire lets its tyres go one at a time and then the struts. Fuel running in the road is a foam job, and the people lying beside it come first. An electric car keeps relighting what you have just put out until you get the line low under the sill and hold it there. Each is its own problem, not a house fire with a different picture."
     },
     {
-     "title": "Houses worth searching",
-     "text": "Bungalows, two storeys, a narrow three-storey terrace with low ceilings and two flights of stairs, and a house with a cellar where the fire is below you. Some are tidy; some are packed to the ceiling, which is more fuel and less room to work."
+     "title": "Ladders",
+     "text": "A ground ladder off the side of the engine and, later, the turntable on top of it. Ask for one on the radio, climb it a rung at a time, take the glass out at the top and go in — and bring someone back down it when the stairs are gone."
+    },
+    {
+     "title": "A station you build",
+     "text": "Every call pays and earns rank. You begin as a volunteer company that can get people out of a house and not much more. A charter makes you a career department with a modern engine, foam, a deck gun, a ground ladder and a second firefighter; another makes you a regional service with the turntable and the far end of the kit. Sixty-five items, each one changing the simulation rather than a number."
+    },
+    {
+     "title": "Places worth searching",
+     "text": "Bungalows, two storeys, a narrow three-storey terrace, and a house with a cellar where the fire is below you. Then the ones that are not houses: a primary school with a corridor of classrooms on each of two floors, a cottage hospital with an oxygen store two doors from the kitchen, and a shopping arcade where every shop opens onto the same concourse."
     },
     {
      "title": "A fire you can hear",
      "text": "Every sound is synthesised rather than sampled. The fire is four beds — the pressure you feel, the roar, the crackle, the air being pulled in — mixed live against how hard it is burning where you stand and how much air is moving. A tiled bathroom rings and a carpeted bedroom does not. A wall between you and the fire closes the sound down, and a cylinder going off takes your hearing for a few seconds."
     },
     {
-     "title": "Instruments, not a readout",
-     "text": "Cylinder contents are a round gauge with a needle, because that is a reading you take in a quarter of a second. The four lights a real set puts in the corner of your mask are there, going out a quarter at a time. The nozzle is a ring of sixty-four clicks around the crosshair with the cone it is throwing drawn inside it."
+     "title": "A helmet camera, or instruments",
+     "text": "The view is a helmet camera with the readings in brackets down one side: air, pressure at the tip, foam on or off, how much hose is off the bed. If you would rather have instruments, they are one option away: a round cylinder gauge with a needle, the four lights a real set puts in the corner of your mask, and the nozzle as a ring of sixty-four clicks round the crosshair."
     }
    ],
    "facts": [
@@ -152,7 +161,7 @@
     },
     {
      "label": "Version",
-     "value": "0.4.0 beta"
+     "value": "0.6.0 beta"
     }
    ],
    "links": {
@@ -164,7 +173,7 @@
     "Python": 24000
    },
    "created": "2026-12-31T06:00:00Z",
-   "pushed": "2026-12-31T12:35:00Z",
+   "pushed": "2026-12-31T22:10:00Z",
    "license": null,
    "accent": [
     "#ff8a3d",
@@ -250,7 +259,15 @@
     ],
     [
      "Radio the crew",
-     "Tab, or click the right stick"
+     "Space or Tab and then one key, or click the right stick and then one button"
+    ],
+    [
+     "Haul the slack in on the line",
+     "H, or hold View"
+    ],
+    [
+     "Ladder to a window",
+     "Radio card then V or RB; E or A at its foot, W and S to climb"
     ],
     [
      "Doors, people, hydrant, gas",
@@ -282,6 +299,30 @@
      "alt": "The living room gone, and the smoke layer banked down to the door frame"
     },
     {
+     "src": "assets/shots/flashover/drive.webp",
+     "thumb": "assets/shots/flashover/drive-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "A car alight on the drive, nose against the garage door, and the house starting to take",
+     "alt": "A car alight on the drive, nose against the garage door, and the house starting to take"
+    },
+    {
+     "src": "assets/shots/flashover/road.webp",
+     "thumb": "assets/shots/flashover/road-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "Two cars in the road, fuel burning under both, and somebody down beside it",
+     "alt": "Two cars in the road, fuel burning under both, and somebody down beside it"
+    },
+    {
+     "src": "assets/shots/flashover/aerial.webp",
+     "thumb": "assets/shots/flashover/aerial-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "The turntable ladder run out to a bedroom window",
+     "alt": "The turntable ladder run out to a bedroom window"
+    },
+    {
      "src": "assets/shots/flashover/stream.webp",
      "thumb": "assets/shots/flashover/stream-t.webp",
      "w": 1600,
@@ -296,6 +337,30 @@
      "h": 900,
      "caption": "Click forty-one: wide enough to cool the gas and shield you",
      "alt": "Click forty-one: wide enough to cool the gas and shield you"
+    },
+    {
+     "src": "assets/shots/flashover/school.webp",
+     "thumb": "assets/shots/flashover/school-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "A primary school on two floors: bigger than any house, and longer to search",
+     "alt": "A primary school on two floors: bigger than any house, and longer to search"
+    },
+    {
+     "src": "assets/shots/flashover/ward.webp",
+     "thumb": "assets/shots/flashover/ward-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "A hospital ward. The people you are looking for are in bed",
+     "alt": "A hospital ward. The people you are looking for are in bed"
+    },
+    {
+     "src": "assets/shots/flashover/arcade.webp",
+     "thumb": "assets/shots/flashover/arcade-t.webp",
+     "w": 1600,
+     "h": 900,
+     "caption": "A shopping arcade: open shopfronts on one concourse, so smoke from one is in all of them",
+     "alt": "A shopping arcade: open shopfronts on one concourse, so smoke from one is in all of them"
     },
     {
      "src": "assets/shots/flashover/steam.webp",
